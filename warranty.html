@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fading West — Warranty</title>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;700;800&amp;family=Montserrat:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Montserrat,Arial,Helvetica,sans-serif;background:#161d30}
+a{color:#202a44;text-decoration:none}a:hover{color:#af272f}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #af272f;outline-offset:2px}
+@media (max-width: 760px){.fw-wide{display:none !important}}
+/* Benefits + not covered: yellow panel with an overlapping white card */
+.fw-bnc{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,1.4fr) minmax(0,5fr);align-items:start}
+.fw-bnc-y{grid-column:1/3;grid-row:1}
+.fw-bnc-c{grid-column:2/4;grid-row:1;margin-top:clamp(48px,5.56vw,80px);position:relative}
+@media (max-width: 860px){.fw-bnc{grid-template-columns:minmax(0,1fr)}.fw-bnc-y{grid-column:1}.fw-bnc-c{grid-column:1;grid-row:2;margin:-32px 16px 0}}
+/* Header navigation: split left/right around the centered logo */
+.fw-navlist{margin:0;padding:0;list-style:none;display:flex;align-items:center;gap:clamp(12px, 3.6vw - 16px, 36px)}
+.fw-navlist li{position:relative}.fw-dd li{position:static}
+.fw-navitem{display:inline-flex;align-items:center;height:44px;padding:0;border:0;background:none;cursor:pointer;font-family:Montserrat,Arial,Helvetica,sans-serif;font-size:10px;line-height:16px;font-weight:700;letter-spacing:clamp(0.6px, 0.21vw - 1.6px, 1.4px);text-transform:uppercase;white-space:nowrap;color:#ffffff !important;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:7px;text-decoration-thickness:1px;transition:text-decoration-color .2s}
+.fw-navitem:hover{text-decoration-color:#ffffff}
+.fw-ddwrap{position:absolute;top:100%;left:-24px;min-width:240px}
+.fw-ddbg{position:absolute;inset:0;z-index:30;background:#202a44;mix-blend-mode:multiply;opacity:0.25;pointer-events:none}
+.fw-dd{position:relative;z-index:31;margin:0;padding:18px 24px 20px;list-style:none}
+.fw-dd li+li{margin-top:4px}
+.fw-dd a{display:block;padding:8px 0;font-size:10px;line-height:16px;white-space:nowrap;color:#d9d9d6 !important}
+.fw-dd a:hover{color:#f1b434 !important}
+.fw-contact{display:inline-flex;align-items:center;height:44px;padding:0 clamp(12px, 1.5vw, 22px);border:1px solid #ffffff;font-size:10px;line-height:16px;font-weight:700;letter-spacing:0.14em;white-space:nowrap;color:#ffffff !important;transition:background .2s,color .2s,border-color .2s}
+.fw-contact:hover{background:#f1b434;border-color:#f1b434;color:#202a44 !important}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="page">
+<div style="background: #161d30; font-family: Montserrat, Arial, Helvetica, sans-serif; color: #414140">
+
+<section style="position: relative; min-height: clamp(640px, 56.94vw, 820px); display: flex; flex-direction: column; overflow: hidden; background: #161d30">
+<img src="assets/7521a76c891bb81494038c8ce3d2ff4c.jpg" alt="Open kitchen and living room inside a Fading West home, with stainless appliances and a ductless heat pump" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block">
+<div style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: {{heroScrim}}"></div>
+<header style="position: relative; height: 104px; box-sizing: border-box; padding: 0 clamp(20px, 3.9%, 56px); display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.2)">
+<div style="justify-self: start; display: flex; align-items: center">
+<nav aria-label="Primary"><ul class="fw-navlist">
+<li class="fw-has-dd" onMouseEnter="{{ ddAboutOpen }}" onMouseLeave="{{ ddClose }}"><button type="button" class="fw-navitem" aria-haspopup="true" aria-expanded="{{ ddAboutExpanded }}" onClick="{{ ddAboutToggle }}" style="font-size: 10px">About</button><sc-if value="{{ ddAboutShown }}" hint-placeholder-val="{{ false }}"><div class="fw-ddwrap"><div class="fw-ddbg" aria-hidden="true" style="background: #202a44; mix-blend-mode: multiply; opacity: 0.25"></div><ul class="fw-dd"><li><a href="our-story.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Our Story</a></li><li><a href="our-team.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Our Team</a></li><li><a href="faqs.html" style="font-size: 10px; line-height: 16px; font-weight: 700">FAQs</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Financing</a></li></ul></div></sc-if></li>
+<li class="fw-has-dd" onMouseEnter="{{ ddServeOpen }}" onMouseLeave="{{ ddClose }}"><button type="button" class="fw-navitem" aria-haspopup="true" aria-expanded="{{ ddServeExpanded }}" onClick="{{ ddServeToggle }}" style="font-size: 10px">Who We Serve</button><sc-if value="{{ ddServeShown }}" hint-placeholder-val="{{ false }}"><div class="fw-ddwrap"><div class="fw-ddbg" aria-hidden="true" style="background: #202a44; mix-blend-mode: multiply; opacity: 0.25"></div><ul class="fw-dd"><li><a href="municipalities-nonprofits.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Municipalities &amp; Nonprofits</a></li><li><a href="developers.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Developers</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Builders &amp; Dealers</a></li><li><a href="homeowners.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Homeowners</a></li></ul></div></sc-if></li>
+<li class="fw-has-dd" onMouseEnter="{{ ddCollectionsOpen }}" onMouseLeave="{{ ddClose }}"><button type="button" class="fw-navitem" aria-haspopup="true" aria-expanded="{{ ddCollectionsExpanded }}" onClick="{{ ddCollectionsToggle }}" style="font-size: 10px">Home Collections</button><sc-if value="{{ ddCollectionsShown }}" hint-placeholder-val="{{ false }}"><div class="fw-ddwrap"><div class="fw-ddbg" aria-hidden="true" style="background: #202a44; mix-blend-mode: multiply; opacity: 0.25"></div><ul class="fw-dd"><li><a href="home-collections.html" style="font-size: 10px; line-height: 16px; font-weight: 700">The Cypress Collection</a></li><li><a href="home-collections.html" style="font-size: 10px; line-height: 16px; font-weight: 700">The Aspen Collection</a></li><li><a href="home-collections.html" style="font-size: 10px; line-height: 16px; font-weight: 700">The Redwood Collection</a></li></ul></div></sc-if></li>
+<li><a class="fw-navitem" href="portfolio.html" style="font-size: 10px">Portfolio</a></li>
+</ul></nav>
+</div>
+<a href="index.html" aria-label="Fading West home" onMouseLeave="{{ logoLeave }}" onFocus="{{ logoEnter }}" onBlur="{{ logoLeave }}" style="position: relative; display: block; line-height: 0"><svg viewBox="0 0 990.9 254.5" width="179" height="46" fill="#ffffff" aria-hidden="true" style="display: block; width: clamp(132px, 12.43vw, 179px); height: auto; aspect-ratio: 990.9 / 254.5; overflow: visible"><g style="opacity: {{ logoWordOpacity }}; transform: {{ logoWordTransform }}; transition: opacity 2.4s cubic-bezier(0.4, 0, 0.2, 1), transform 2.8s cubic-bezier(0.4, 0, 0.2, 1)"><path d="M506.93 213.07L484.92 142.68L456.52 142.68L433.42 212.45L411.42 142.68L379.57 142.68L415 251.94L448.09 251.94L469.94 185.45L490.85 251.94L523.94 251.94L559.37 142.68L529.87 142.68L506.93 213.07"></path><path d="M601.04 208.08L649.58 208.08L649.58 184.98L601.04 184.98L601.04 166.56L656.14 166.56L656.14 142.68L570.45 142.68L570.45 251.94L658.16 251.94L658.16 228.06L601.04 228.06L601.04 208.08"></path><path d="M743.51 191.53C738.05 189.49 731.15 187.6 722.83 185.82C715.44 184.26 710.08 182.76 706.75 181.3C703.43 179.84 701.76 177.66 701.76 174.75C701.76 171.84 703.17 169.46 705.97 167.65C708.79 165.83 713.26 164.92 719.4 164.92C729.18 164.92 739.27 167.72 749.68 173.34L759.2 150.4C753.89 147.28 747.75 144.91 740.78 143.3C733.81 141.69 726.73 140.87 719.56 140.87C709.05 140.87 700.17 142.44 692.94 145.56C685.71 148.68 680.27 152.93 676.63 158.27C672.99 163.63 671.17 169.65 671.17 176.31C671.17 183.9 673.15 189.94 677.1 194.41C681.05 198.88 685.79 202.13 691.3 204.16C696.82 206.2 703.69 208.09 711.9 209.87C719.4 211.53 724.83 213.12 728.22 214.62C731.6 216.13 733.29 218.45 733.29 221.57C733.29 227.5 727.36 230.47 715.5 230.47C709.26 230.47 702.91 229.48 696.45 227.5C690 225.53 684.33 222.92 679.45 219.7L669.3 242.48C674.5 246.13 681.26 249.04 689.59 251.22C697.91 253.41 706.49 254.5 715.34 254.5C725.74 254.5 734.59 252.91 741.87 249.74C749.16 246.56 754.62 242.33 758.26 237.02C761.9 231.71 763.73 225.78 763.73 219.23C763.73 211.63 761.72 205.63 757.71 201.2C753.7 196.78 748.97 193.56 743.51 191.53"></path><path d="M772 167.2L805.56 167.2L805.56 251.94L836.46 251.94L836.46 167.2L869.86 167.2L869.86 142.68L772 142.68L772 167.2"></path><path d="M410.48 73.98L458.7 73.98L458.7 50.11L410.48 50.11L410.48 26.06L465.26 26.06L465.26 2.19L379.58 2.19L379.58 111.44L410.48 111.44L410.48 73.98"></path><path d="M521.91 32.46L535.95 67.43L507.86 67.43L521.91 32.46M490.22 111.44L498.81 90.22L545 90.22L553.59 111.44L585.74 111.44L537.36 2.19L506.93 2.19L458.7 111.44L490.22 111.44"></path><path d="M626.63 86.77L626.63 26.85L646.14 26.85C655.51 26.85 663.02 29.51 668.7 34.81C674.36 40.11 677.2 47.45 677.2 56.81C677.2 66.17 674.36 73.52 668.7 78.82C663.02 84.13 655.51 86.77 646.14 86.77L626.63 86.77M679.23 104.73C688.49 100.25 695.67 93.91 700.77 85.68C705.87 77.47 708.42 67.85 708.42 56.81C708.42 45.79 705.87 36.16 700.77 27.94C695.67 19.73 688.49 13.37 679.23 8.9C669.97 4.43 659.36 2.19 647.39 2.19L595.73 2.19L595.73 111.44L647.39 111.44C659.36 111.44 669.97 109.21 679.23 104.73"></path><path d="M752.01 2.19L721.11 2.19L721.11 111.44L752.01 111.44L752.01 2.19"></path><path d="M840.3 60.41L792.08 2.19L766.64 2.19L766.64 111.44L796.92 111.44L796.92 53.23L845.14 111.44L870.58 111.44L870.58 2.19L840.3 2.19L840.3 60.41"></path><path d="M941.4 70.29L961.1 70.29L961.1 84.44C955.89 86.84 950.33 88.03 944.4 88.03C938.36 88.03 933.01 86.7 928.33 84.04C923.64 81.4 920 77.71 917.4 72.97C914.79 68.23 913.5 62.85 913.5 56.81C913.5 47.35 916.35 39.78 922.08 34.1C927.8 28.44 935.34 25.61 944.71 25.61C955.01 25.61 963.85 29.66 971.24 37.77L990.9 19.98C985.49 13.53 978.74 8.59 970.62 5.16C962.5 1.73 953.35 0 943.15 0C931.49 0 921.04 2.43 911.78 7.26C902.52 12.1 895.28 18.84 890.08 27.47C884.88 36.11 882.28 45.89 882.28 56.81C882.28 67.74 884.88 77.52 890.08 86.15C895.28 94.79 902.47 101.54 911.62 106.37C920.77 111.21 931.08 113.63 942.53 113.63C950.64 113.63 958.76 112.43 966.87 110.03C974.99 107.64 982.17 104.21 988.41 99.73L988.41 70.29L988.41 54.48L988.41 47.01L941.4 47.01L941.4 70.29"></path></g><g style="transform: {{ logoIconTransform }}; transition: transform 2.8s cubic-bezier(0.45, 0, 0.2, 1)"><path d="M142.03 199.47L89.17 252.33L240.11 252.33L187.25 199.47L142.03 199.47"></path><path d="M97.45 157.67L2.81 252.33L68.88 252.33L130.51 190.73L97.45 157.67"></path><path d="M213.73 107.49L341.08 234.85L341.08 2.06L0 2.06L0 234.83L97.46 137.37L140.64 180.56L213.73 107.49"></path><path d="M213.73 127.79L156.37 185.14L193.18 185.14L260.39 252.33L338.26 252.33L213.73 127.79"></path></g></svg><span aria-hidden="true" onMouseEnter="{{ logoEnter }}" style="position: absolute; left: {{ logoIconLeft }}; top: 0; width: 35%; height: 100%"></span></a>
+<div style="justify-self: end; display: flex; align-items: center; gap: clamp(12px, 3.6vw - 16px, 36px)">
+<nav aria-label="More"><ul class="fw-navlist">
+<li class="fw-has-dd" onMouseEnter="{{ ddNewsOpen }}" onMouseLeave="{{ ddClose }}"><button type="button" class="fw-navitem" aria-haspopup="true" aria-expanded="{{ ddNewsExpanded }}" onClick="{{ ddNewsToggle }}" style="font-size: 10px">In the News</button><sc-if value="{{ ddNewsShown }}" hint-placeholder-val="{{ false }}"><div class="fw-ddwrap"><div class="fw-ddbg" aria-hidden="true" style="background: #202a44; mix-blend-mode: multiply; opacity: 0.25"></div><ul class="fw-dd"><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Press</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Offsite Construction Summit</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Precision Contractor Partnership</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">DHHL Partnership</a></li></ul></div></sc-if></li>
+<li><a class="fw-navitem" href="#" style="font-size: 10px">For Sale</a></li>
+<li><a class="fw-navitem" href="careers.html" style="font-size: 10px">Careers</a></li>
+</ul></nav>
+<a class="fw-contact" href="contact.html" style="font-size: 10px">CONTACT US</a>
+</div>
+</header>
+<div style="position: relative; flex-grow: 1; box-sizing: border-box; padding: clamp(64px, 7.78vw, 112px) clamp(24px, 8.333%, 120px); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 28px">
+<h1 style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; font-family: Saira, Impact, &quot;Arial Narrow&quot;, sans-serif; color: #ffffff; text-transform: uppercase; width: min(1230px, calc(100vw - 48px)); font-size: 76px; line-height: 0.9; font-weight: 800; letter-spacing: 0px; font-style: normal">
+<span style="font-size: clamp(20px, 2.4vw, 34px); line-height: 1.1; font-weight: 400; letter-spacing: 0.06em">The new <span style="font-weight: 800; color: #f1b434">gold</span> standard of</span>
+<span style="font-size: clamp(36px, 5.56vw, 80px); line-height: 0.88; font-weight: 800">Home Warranty</span>
+</h1>
+
+<div style="margin-top: 8px; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px">
+<a href="#coverage" style="display: inline-flex; align-items: center; height: 56px; padding: 0 32px; background: #f1b434; color: #202a44; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em">SEE WHAT'S COVERED</a>
+<a href="#" style="display: inline-flex; align-items: center; height: 56px; box-sizing: border-box; padding: 0 32px; border: 2px solid #ffffff; color: #ffffff; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em">FILE A CLAIM</a>
+</div>
+</div>
+</section>
+
+<section style="background: #ffffff; padding: clamp(64px, 7.78vw, 112px) 0 clamp(72px, 8.333vw, 120px)">
+<div style="box-sizing: border-box; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 8.333%, 120px); display: flex; flex-direction: column; align-items: center; gap: clamp(48px, 6.11vw, 88px)">
+<div style="width: fit-content; max-width: min(1040px, 100%); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">FADING WEST + HomeCarePlus<sup style="position: relative; top: -0.7em; font-size: 0.55em; line-height: 0; vertical-align: baseline; letter-spacing: 0px">®</sup> Warranty Program</p>
+<h2 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(40px, 5vw, 72px); line-height: 0.95; font-weight: 800; color: #202a44; text-transform: uppercase; width: 1085px">A BETTER WARRANTY BUILT IN.</h2>
+<p style="margin: 0; width: 0; min-width: 100%; font-size: 20px; line-height: 1.6; color: #414140; text-wrap: pretty">Fading West Homes has partnered with HomeCarePlus<sup style="position: relative; top: -0.7em; font-size: 0.55em; line-height: 0; vertical-align: baseline; letter-spacing: 0px">®</sup> to back every qualifying home with a<br><b>7-year systems warranty and a 10-year structural warranty.</b></p>
+</div>
+</div>
+<div style="margin-top: clamp(48px, 6.11vw, 88px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); gap: 48px 0; align-items: center">
+<div style="position: relative; height: clamp(420px, 45vw, 600px); overflow: hidden">
+<img src="assets/6910249f4c749b8a69e1e11083a70a2c.jpg" alt="A row of colorful Fading West homes beneath a rainbow" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 80% center; display: block">
+</div>
+<div style="box-sizing: border-box; padding: 0 max(clamp(24px, 8.333vw, 120px), calc((100vw - 1200px) / 2)) 0 clamp(24px, 8.333vw, 120px); display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 26px; line-height: 1.3; font-weight: 700; color: #202a44">Quality you can count on, well beyond move-in day.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #414140">Every Fading West home is pre-built in our climate-controlled factory in Buena Vista and third-party certified before it leaves the floor. This warranty program reinforces that commitment to long-term quality and durability.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.7; color: #414140">Coverage includes parts and labor, carries a low deductible, and transfers to the next owner if you sell. Help is available nationwide through a toll-free line.</p>
+<a href="#coverage" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding: 14px 0; color: #202a44; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase">See what's covered<svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke="#af272f" stroke-width="2" aria-hidden="true"><path d="M0 6h18M13 1l5 5-5 5"></path></svg></a>
+<dl style="margin: 22px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 28px 40px">
+<div>
+<dt style="padding-bottom: 14px; border-bottom: 2px solid #f1b434; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 44px; line-height: 1; font-weight: 800; color: #202a44">7 YEARS</dt>
+<dd style="margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: #414140">Plumbing, heating &amp; HVAC, and appliances</dd>
+</div>
+<div>
+<dt style="padding-bottom: 14px; border-bottom: 2px solid #f1b434; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 44px; line-height: 1; font-weight: 800; color: #202a44">10 YEARS</dt>
+<dd style="margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: #414140">Framing, roof trusses, sub-floor and more</dd>
+</div>
+</dl>
+</div>
+</div>
+</section>
+
+<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(560px, 100%), 1fr)); background: #202a44">
+<div style="box-sizing: border-box; padding: clamp(56px, 6.667vw, 96px) clamp(24px, 6.667vw, 96px) clamp(56px, 6.667vw, 96px) clamp(24px, 8.333vw, 120px); display: flex; flex-direction: column; justify-content: center; gap: 24px">
+<p style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 800; letter-spacing: 0.4em; color: #f1b434; text-transform: uppercase">Long-term confidence</p>
+<h2 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(36px, 3.9vw, 56px); line-height: 1; font-weight: 800; color: #ffffff; text-transform: uppercase">We build it right. Then we stand behind it.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #d9d9d6">A home is the biggest purchase most families make, so its warranty should last longer than the moving boxes. Ours covers the systems you use every day for seven years, and the structure that holds it all together for ten.</p>
+</div>
+<div style="position: relative; min-height: clamp(300px, 38.89vw, 560px); overflow: hidden">
+<img src="assets/9d3534d8e060b93d67bb9f526429e0b9.jpg" alt="A crane setting the second story of a navy Fading West home on its foundation" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+</div>
+</section>
+
+<section id="coverage" style="background: #f4f4f3; padding: clamp(64px, 7.78vw, 112px) 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 8.333%, 120px); display: flex; flex-direction: column; gap: clamp(40px, 5vw, 72px)">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">What's covered</p>
+<h2 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(36px, 3.9vw, 56px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">Two warranties. One standard.</h2>
+<p style="margin: 0; max-width: 640px; font-size: 18px; line-height: 1.6; color: #414140">Every qualifying Fading West home includes both.*</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(520px, 100%), 1fr)); gap: 24px">
+
+<article style="box-sizing: border-box; padding: clamp(28px, 3.9vw, 56px); background: #ffffff; display: flex; flex-direction: column; gap: 32px">
+<header style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 20px; padding-bottom: 28px; border-bottom: 2px solid #f1b434">
+<span style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(72px, 11.11vw, 160px); line-height: 0.78; font-weight: 800; color: #202a44">7</span>
+<span style="display: flex; flex-direction: column; gap: 8px; padding-bottom: 2px">
+<span style="font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">Year warranty</span>
+<h3 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.78vw, 40px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">Systems</h3>
+</span>
+</div></header>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div>
+<h4 style="margin: 0 0 12px; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 800; color: #af272f; text-transform: uppercase">Plumbing systems</h4>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Leaks and ruptures of water supply, drain, gas, waste and vent lines</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Shower and tub valves, diverters, angle stops, risers and gate valves</span></li>
+</ul>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 800; color: #af272f; text-transform: uppercase">Heating &amp; HVAC systems</h4>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Heat pumps and metering devices</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Furnace components, including transition evaporator coils and drain lines</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Air handling units and transitions</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Secondary drain pans</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Refrigerant lines</span></li>
+</ul>
+</div>
+<div>
+<h4 style="margin: 0 0 12px; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 800; color: #af272f; text-transform: uppercase">Appliances</h4>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 10px 24px">
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Refrigerator</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Built-in microwave</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Dishwasher</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Washer and dryer</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Oven and range</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Water heater</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 16px; line-height: 1.6; color: #414140"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0; margin-top: 8px"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Garbage disposal</span></li>
+</ul>
+</div>
+</div>
+</article>
+
+<article style="box-sizing: border-box; padding: clamp(28px, 3.9vw, 56px); background: #ffffff; display: flex; flex-direction: column; gap: 32px">
+<header style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 20px; padding-bottom: 28px; border-bottom: 2px solid #f1b434">
+<span style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(72px, 11.11vw, 160px); line-height: 0.78; font-weight: 800; color: #202a44">10</span>
+<span style="display: flex; flex-direction: column; gap: 8px; padding-bottom: 2px">
+<span style="font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">Year warranty</span>
+<h3 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.78vw, 40px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">Structural</h3>
+</span>
+</div></header>
+<ul style="margin: -16px 0 0; padding: 0; list-style: none">
+<li style="display: flex; align-items: center; gap: 16px; padding: 16px 0;font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 700; color: #202a44; text-transform: uppercase"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg><span>Tie-down straps &amp; anchors</span></li>
+<li style="display: flex; align-items: center; gap: 16px; padding: 16px 0;font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 700; color: #202a44; text-transform: uppercase"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg>Sub-floor structure</li>
+<li style="display: flex; align-items: center; gap: 16px; padding: 16px 0;font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 700; color: #202a44; text-transform: uppercase"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg>Doors &amp; windows</li>
+<li style="display: flex; align-items: center; gap: 16px; padding: 16px 0;font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 700; color: #202a44; text-transform: uppercase"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg>Load-bearing framing</li>
+<li style="display: flex; align-items: center; gap: 16px; padding: 16px 0;font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 700; color: #202a44; text-transform: uppercase"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg>Roof trusses</li>
+<li style="display: flex; align-items: center; gap: 16px; padding: 16px 0;font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 700; color: #202a44; text-transform: uppercase"><svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg>Interior walls</li>
+</ul>
+<div style="position: relative; flex-grow: 1; min-height: 220px; overflow: hidden">
+<img src="assets/55233f7bbc81162495e2b09587a52d1f.jpg" alt="Modules under construction in the Fading West factory, with sheathed roof trusses and wrapped wall framing" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 62%; display: block">
+</div>
+</article>
+
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #6c6c6b">*Warranty coverage is subject to the terms, conditions and exclusions in the HomeCarePlus<sup style="position: relative; top: -0.7em; font-size: 0.55em; line-height: 0; vertical-align: baseline; letter-spacing: 0">®</sup> warranty agreement.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #ffffff; padding: clamp(56px, 6.667vw, 96px) 0">
+<div class="fw-bnc" style="box-sizing: border-box; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 8.333%, 120px)">
+<div class="fw-bnc-y" style="box-sizing: border-box; padding: clamp(32px, 4.44vw, 64px); background: #f1b434; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 13px; line-height: 1.23; font-weight: 700; letter-spacing: 2.6px; color: #202a44; text-transform: uppercase; font-style: normal; font-family: Montserrat, Arial, Helvetica, sans-serif">Benefits</p>
+<h2 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(30px, 2.8vw, 40px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase; max-width: 460px">Protection that moves with you.</h2>
+<ul style="margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; align-items: center; gap: 14px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700; color: #202a44"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#202a44" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M2 6.5l4 4L14 2"></path></svg>Low Deductible</li>
+<li style="display: flex; align-items: center; gap: 14px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700; color: #202a44"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#202a44" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M2 6.5l4 4L14 2"></path></svg>Parts + Labor Coverage</li>
+<li style="display: flex; align-items: center; gap: 14px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700; color: #202a44"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#202a44" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M2 6.5l4 4L14 2"></path></svg>Nationwide Protection</li>
+<li style="display: flex; align-items: center; gap: 14px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700; color: #202a44"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#202a44" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M2 6.5l4 4L14 2"></path></svg>Toll-Free Assistance</li>
+<li style="display: flex; align-items: center; gap: 14px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700; color: #202a44"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#202a44" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M2 6.5l4 4L14 2"></path></svg>Transferable</li>
+<li style="display: flex; align-items: center; gap: 14px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700; color: #202a44"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#202a44" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M2 6.5l4 4L14 2"></path></svg>Worry-Free Repairs</li>
+<li style="display: flex; align-items: center; gap: 14px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 18px; line-height: 1.4; font-weight: 700; color: #202a44"><svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#202a44" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0"><path d="M2 6.5l4 4L14 2"></path></svg>Peace of Mind</li>
+</ul>
+<a href="#" style="margin-top: 8px; align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding: 14px 0; color: #202a44; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase">Read the full terms<svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#202a44"></path></svg></a>
+</div>
+<div class="fw-bnc-c" style="box-sizing: border-box; padding: clamp(24px, 2.78vw, 40px); background: #ffffff; border: 1px solid #d9d9d6; box-shadow: 0 16px 40px rgba(32, 42, 68, 0.14); display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #202a44; text-transform: uppercase">What's not covered</p><ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 15px; line-height: 1.55; color: #414140"><svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="#202a44" stroke-width="2.5" aria-hidden="true" style="flex-shrink: 0; margin-top: 7px"><path d="M1 1l10 10M11 1L1 11"></path></svg><span>Normal wear and tear</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 15px; line-height: 1.55; color: #414140"><svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="#202a44" stroke-width="2.5" aria-hidden="true" style="flex-shrink: 0; margin-top: 7px"><path d="M1 1l10 10M11 1L1 11"></path></svg><span>Cosmetic items, including paint, finishes, dented flooring and minor cracking</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 15px; line-height: 1.55; color: #414140"><svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="#202a44" stroke-width="2.5" aria-hidden="true" style="flex-shrink: 0; margin-top: 7px"><path d="M1 1l10 10M11 1L1 11"></path></svg><span>Homeowner maintenance issues or neglect</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 15px; line-height: 1.55; color: #414140"><svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="#202a44" stroke-width="2.5" aria-hidden="true" style="flex-shrink: 0; margin-top: 7px"><path d="M1 1l10 10M11 1L1 11"></path></svg><span>Damage caused by misuse, abuse, alterations or improper maintenance</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 15px; line-height: 1.55; color: #414140"><svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="#202a44" stroke-width="2.5" aria-hidden="true" style="flex-shrink: 0; margin-top: 7px"><path d="M1 1l10 10M11 1L1 11"></path></svg><span>Acts of nature, including floods, earthquakes, fire and extreme weather events</span></li>
+<li style="display: flex; align-items: flex-start; gap: 14px; font-size: 15px; line-height: 1.55; color: #414140"><svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="#202a44" stroke-width="2.5" aria-hidden="true" style="flex-shrink: 0; margin-top: 7px"><path d="M1 1l10 10M11 1L1 11"></path></svg><span>Landscaping, driveways, walkways and other exterior site features</span></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section style="background: #f4f4f3; padding: clamp(48px, 5vw, 72px) 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 8.333%, 120px); display: flex; flex-wrap: wrap; align-items: center; gap: 32px clamp(32px, 3.33vw, 48px)">
+<div style="flex: 0.8 1 260px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; text-align: left; gap: 14px">
+
+<h2 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(28px, 2.5vw, 36px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">Keep these numbers handy.</h2>
+<p style="margin: 0; width: 0; min-width: 100%; font-size: 15px; line-height: 1.6; color: #414140; text-wrap: pretty">HomeCarePlus<sup style="position: relative; top: -0.7em; font-size: 0.55em; line-height: 0; vertical-align: baseline; letter-spacing: 0">®</sup> answers questions about your coverage. CornerStone United handles claims. Both offer toll-free assistance.</p>
+</div>
+<div style="flex: 2 1 min(600px, 100%); min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px">
+<article style="box-sizing: border-box; padding: clamp(24px, 2.5vw, 36px); background: #ffffff; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 24px; padding-bottom: 6px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">For more information</p>
+<h3 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 22px; line-height: 1.1; font-weight: 800; color: #202a44; text-transform: uppercase">HomeCarePlus<sup style="position: relative; top: -0.7em; font-size: 0.55em; line-height: 0; vertical-align: baseline; letter-spacing: 0">®</sup></h3>
+</div>
+<img src="assets/fc227ca3d07d1c2b5fb043594968dcfb.png" alt="HomeCarePlus Warranty Program" style="height: 60px; width: auto; max-width: 100%; object-fit: contain; display: block">
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #414140">Coverage details, terms and general warranty questions.</p>
+<a href="tel:8008513738" style="margin-top: 6px; align-self: flex-start; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 22px; line-height: 1; font-weight: 800; color: #202a44">800.851.3738</a>
+<a href="https://hcpwarranty.com" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding: 14px 0; color: #202a44; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; max-width: 100%; overflow-wrap: anywhere">hcpwarranty.com<svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg></a>
+</article>
+<article style="box-sizing: border-box; padding: clamp(24px, 2.5vw, 36px); background: #ffffff; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 24px; padding-bottom: 6px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">For claims</p>
+<h3 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 22px; line-height: 1.1; font-weight: 800; color: #202a44; text-transform: uppercase">CornerStone United</h3>
+</div>
+<img src="assets/696c4628f3ca3504a00778441020d8d6.png" alt="CornerStone United" style="height: 60px; width: auto; display: block">
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #414140">Start a claim on a covered system or structural item.</p>
+<a href="tel:8664053242" style="margin-top: 6px; align-self: flex-start; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 22px; line-height: 1; font-weight: 800; color: #202a44">866.405.3242</a>
+<a href="https://cornerstoneunited.com" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; padding: 14px 0; color: #202a44; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; max-width: 100%; overflow-wrap: anywhere">cornerstoneunited.com<svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg></a>
+</article>
+</div>
+</div>
+</section>
+
+<section style="background: #161d30">
+<div role="region" aria-roledescription="carousel" aria-label="Fading West communities" onMouseEnter="{{ carPause }}" onMouseLeave="{{ carResume }}" onFocus="{{ carPause }}" onBlur="{{ carResume }}" style="position: relative; width: 100%; height: clamp(260px, 50vw, 720px); overflow: hidden; background: #161d30">
+<img src="assets/c4807460f359ad1a4f2d47c60db2c019.jpg" alt="Two-story Fading West homes with front porches and board-and-batten siding" aria-hidden="{{ carHid0 }}" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 75%; display: block; opacity: {{ carOp0 }}; transition: opacity 900ms ease">
+<img src="assets/fdd20f59e65cf3bb1189fc0918823064.jpg" alt="Neighbors sharing an outdoor meal in a Fading West community" aria-hidden="{{ carHid1 }}" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; opacity: {{ carOp1 }}; transition: opacity 900ms ease">
+<img src="assets/22b4988071ec0f6aba828ee7b4af85fa.jpg" alt="Fading West townhome rooftops beneath the mountains at dusk" aria-hidden="{{ carHid2 }}" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block; opacity: {{ carOp2 }}; transition: opacity 900ms ease">
+<img src="assets/587f64f1eb3b81656c58da6c1f59a5a7.jpg" alt="Residents gathering at a timber pavilion surrounded by Fading West townhomes" aria-hidden="{{ carHid3 }}" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block; opacity: {{ carOp3 }}; transition: opacity 900ms ease">
+<div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 30%; background: linear-gradient(180deg, rgba(22, 29, 48, 0) 0%, rgba(22, 29, 48, 0.55) 100%); pointer-events: none"></div>
+<div style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; box-sizing: border-box; padding: 0 clamp(72px, 8.333%, 120px); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: clamp(10px, 1.4vw, 20px); background: rgba(22, 29, 48, 0.42); pointer-events: none">
+<h2 style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(32px, 5vw, 72px); line-height: 0.95; color: #ffffff; text-transform: uppercase">
+<span style="font-weight: 800">Built better.</span>
+<span style="font-weight: 400">Backed longer.</span>
+</h2>
+<p style="margin: 0; font-size: clamp(15px, 1.25vw, 18px); line-height: 1.6; color: #ffffff">Trusted modular housing, protected for years to come.</p>
+</div>
+<button type="button" aria-label="Previous photo" onClick="{{ carPrev }}" style="position: absolute; left: clamp(12px, 2.22vw, 32px); top: 50%; transform: translateY(-50%); width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: rgba(32, 42, 68, 0.8); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" stroke="#ffffff" stroke-width="2.5" aria-hidden="true"><path d="M10 2L2 10l8 8"></path></svg></button>
+<button type="button" aria-label="Next photo" onClick="{{ carNext }}" style="position: absolute; right: clamp(12px, 2.22vw, 32px); top: 50%; transform: translateY(-50%); width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: rgba(32, 42, 68, 0.8); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="20" viewBox="0 0 12 20" fill="none" stroke="#ffffff" stroke-width="2.5" aria-hidden="true"><path d="M2 2l8 8-8 8"></path></svg></button>
+<div style="position: absolute; left: 0; right: 0; bottom: clamp(8px, 1.11vw, 16px); display: flex; justify-content: center; gap: 2px">
+<sc-for list="{{ carDots }}" as="dot" hint-placeholder-count="4">
+<button type="button" aria-label="{{ dot.label }}" aria-current="{{ dot.current }}" onClick="{{ dot.go }}" style="width: 44px; height: 44px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><span style="display: block; width: {{ dot.w }}; height: 4px; background: {{ dot.bg }}; transition: width 300ms ease, background-color 300ms ease"></span></button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<nav aria-label="Continue exploring" style="overflow: hidden; background: #202a44; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr))">
+<a href="homeowners.html" style="box-sizing: border-box; padding: clamp(40px, 4.44vw, 64px) clamp(24px, 6.667vw, 96px) clamp(40px, 4.44vw, 64px) clamp(24px, 8.333vw, 120px); display: flex; align-items: center; gap: 28px; border-bottom: 1px solid #636a7c">
+<svg width="32" height="20" viewBox="0 0 32 20" fill="none" stroke="#f1b434" stroke-width="2" aria-hidden="true" style="flex-shrink: 0"><path d="M32 10H3M11 2L3 10l8 8"></path></svg>
+<span style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Return to</span>
+<span style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(30px, 2.78vw, 40px); line-height: 1; font-weight: 800; color: #ffffff; text-transform: uppercase">Homeowners</span>
+</span>
+</a>
+<a href="#" style="box-sizing: border-box; margin-left: -1px; padding: clamp(40px, 4.44vw, 64px) clamp(24px, 8.333vw, 120px) clamp(40px, 4.44vw, 64px) clamp(24px, 6.667vw, 96px); display: flex; align-items: center; justify-content: flex-end; gap: 28px; text-align: right; border-left: 1px solid #636a7c; border-bottom: 1px solid #636a7c">
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 10px">
+<span style="font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Continue to</span>
+<span style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(30px, 2.78vw, 40px); line-height: 1; font-weight: 800; color: #ffffff; text-transform: uppercase">Financing</span>
+</span>
+<svg width="32" height="20" viewBox="0 0 32 20" fill="none" stroke="#f1b434" stroke-width="2" aria-hidden="true" style="flex-shrink: 0"><path d="M0 10h29M21 2l8 8-8 8"></path></svg>
+</a>
+</nav>
+
+<footer style="background: #161d30; padding: clamp(64px, 6.11vw, 88px) 0 40px">
+<div style="box-sizing: border-box; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 8.333%, 120px); display: flex; flex-direction: column; gap: clamp(40px, 4.44vw, 64px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px clamp(40px, 4.44vw, 64px)">
+<div style="flex: 0 0 auto">
+<img src="assets/ec9ca1004370ee4f99967ed9f83e960c.svg" alt="Fading West" style="height: 56px; width: auto; display: block">
+<p style="margin: 24px 0 16px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 1.23; font-weight: 700; color: #ffffff; text-transform: uppercase; letter-spacing: 2.6px; font-style: normal">We build community.</p>
+<address style="font-style: normal; font-size: 14px; line-height: 1.75; color: #d9d9d6">1950 McCormick Place<br>Buena Vista, CO 81211<br><a href="tel:7193168600" style="color: #ffffff">719-316-8600</a><br><a href="mailto:admin@fadingwest.com" style="color: #ffffff">admin@fadingwest.com</a></address>
+</div>
+<div style="flex: 1 1 760px; max-width: 920px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px 28px">
+<nav aria-label="About" style="flex: 0 1 auto">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">About</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li><a href="our-story.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Our Story</a></li>
+<li><a href="our-team.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Our Team</a></li>
+<li><a href="faqs.html" style="color: #ffffff; font-size: 14px; line-height: 20px">FAQs</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Financing</a></li>
+</ul>
+</nav>
+<nav aria-label="Who We Serve" style="flex: 0 1 auto">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Who We Serve</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li><a href="municipalities-nonprofits.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Municipalities &amp; Nonprofits</a></li>
+<li><a href="developers.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Developers</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Builders &amp; Dealers</a></li>
+<li><a href="homeowners.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Homeowners</a></li>
+</ul>
+</nav>
+<nav aria-label="Home Collections" style="flex: 0 1 auto">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Home Collections</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li><a href="home-collections.html" style="color: #ffffff; font-size: 14px; line-height: 20px">The Cypress Collection</a></li>
+<li><a href="home-collections.html" style="color: #ffffff; font-size: 14px; line-height: 20px">The Aspen Collection</a></li>
+<li><a href="home-collections.html" style="color: #ffffff; font-size: 14px; line-height: 20px">The Redwood Collection</a></li>
+</ul>
+</nav>
+<nav aria-label="In the News" style="flex: 0 1 auto">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">In the News</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Press</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Offsite Construction Summit</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Precision Contractor Partnership</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">DHHL Partnership</a></li>
+</ul>
+</nav>
+<nav aria-label="More" style="flex: 0 1 auto">
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 22px">
+<li><a href="portfolio.html" style="display: inline-block; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Portfolio</a></li>
+<li><a href="#" style="display: inline-block; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">For Sale</a></li>
+<li><a href="careers.html" style="display: inline-block; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Careers</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div style="padding-top: 24px; border-top: 1px solid #636a7c; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 28px">
+<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #bcbfc7">© 2026 Fading West Development. All rights reserved.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 28px">
+<li><a href="#" style="display: inline-flex; align-items: center; height: 44px; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.2em">LINKEDIN</a></li>
+<li><a href="#" style="display: inline-flex; align-items: center; height: 44px; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.2em">FACEBOOK</a></li>
+<li><a href="#" style="display: inline-flex; align-items: center; height: 44px; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.2em">INSTAGRAM</a></li>
+</ul>
+</div>
+</div>
+</footer>
+
+</div>
+</template>
+<script src="js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  logoSet(p) { this.setState(p); }
+  ddSet(k) { this.setState({ dd: k }); }
+  carGo(i) { this.setState({ car: (i + 4) % 4 }); this.carStart(); }
+  carStart() {
+    clearInterval(this.carTimer);
+    if (this.carReduced) return;
+    this.carTimer = setInterval(() => {
+      if (this.carPaused) return;
+      this.setState({ car: ((((this.state && this.state.car) || 0) + 1) % 4) });
+    }, 5000);
+  }
+  renderVals() {
+    const car = (this.state && this.state.car) || 0;
+    const carVals = {};
+    [0, 1, 2, 3].forEach((i) => { carVals['carOp' + i] = i === car ? '1' : '0'; carVals['carHid' + i] = i === car ? 'false' : 'true'; });
+    const carDots = [0, 1, 2, 3].map((i) => ({ label: 'Show photo ' + (i + 1) + ' of 4', current: i === car ? 'true' : 'false', w: i === car ? '28px' : '12px', bg: i === car ? '#f1b434' : 'rgba(255, 255, 255, 0.75)', go: () => this.carGo(i) }));
+    const o = this.props.heroOverlay ?? 0.72;
+    const bot = Math.min(0.95, o + 0.2).toFixed(2);
+    const dd = (this.state && this.state.dd) || '';
+    const ddAboutShown = dd === 'About';
+    const ddCollectionsShown = dd === 'Collections';
+    const ddServeShown = dd === 'Serve';
+    const ddNewsShown = dd === 'News';
+    const logoHidden = !!(this.state && this.state.logoTimerDone) && !(this.state && this.state.logoHover);
+    return {
+      ...carVals,
+      carDots,
+      carPrev: () => this.carGo(car - 1),
+      carNext: () => this.carGo(car + 1),
+      carPause: () => { this.carPaused = true; },
+      carResume: () => { this.carPaused = false; },
+      logoWordOpacity: logoHidden ? '0' : '1',
+      logoWordTransform: logoHidden ? 'translateX(-180px)' : 'translateX(0px)',
+      logoIconTransform: logoHidden ? 'translateX(325px)' : 'translateX(0px)',
+      logoIconLeft: logoHidden ? '32.8%' : '0%',
+      logoEnter: () => { clearTimeout(this.logoLeaveTimer); this.logoSet({ logoHover: true }); },
+      logoLeave: () => { clearTimeout(this.logoLeaveTimer); this.logoLeaveTimer = setTimeout(() => this.logoSet({ logoHover: false }), 3000); },
+      ddAboutShown, ddAboutExpanded: ddAboutShown ? 'true' : 'false', ddAboutOpen: () => this.ddSet('About'), ddAboutToggle: () => this.ddSet(dd === 'About' ? '' : 'About'),
+      ddCollectionsShown, ddCollectionsExpanded: ddCollectionsShown ? 'true' : 'false', ddCollectionsOpen: () => this.ddSet('Collections'), ddCollectionsToggle: () => this.ddSet(dd === 'Collections' ? '' : 'Collections'),
+      ddServeShown, ddServeExpanded: ddServeShown ? 'true' : 'false', ddServeOpen: () => this.ddSet('Serve'), ddServeToggle: () => this.ddSet(dd === 'Serve' ? '' : 'Serve'),
+      ddNewsShown, ddNewsExpanded: ddNewsShown ? 'true' : 'false', ddNewsOpen: () => this.ddSet('News'), ddNewsToggle: () => this.ddSet(dd === 'News' ? '' : 'News'),
+      ddClose: () => this.ddSet(''),
+      heroScrim: 'linear-gradient(180deg, rgba(22, 29, 48, ' + o + ') 0%, rgba(22, 29, 48, ' + o + ') 55%, rgba(22, 29, 48, ' + bot + ') 100%)'
+    };
+  }
+  componentDidMount() {
+    this.logoTimer = setTimeout(() => this.setState({ logoTimerDone: true }), 7000);
+    try { this.carReduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) { this.carReduced = false; }
+    this.carStart();
+  }
+  componentWillUnmount() {
+    clearTimeout(this.logoTimer);
+    clearTimeout(this.logoLeaveTimer);
+    clearInterval(this.carTimer);
+  }
+}
+DCLite.mount(Component, document.getElementById('page'), document.getElementById('app'), {"heroOverlay": 0.72});
+</script>
+</body>
+</html>

@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fading West — Contact Our Sales Team</title>
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;700;800&amp;family=Montserrat:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Montserrat,Arial,Helvetica,sans-serif;background:#161d30}
+a{color:#202a44;text-decoration:none}a:hover{color:#af272f}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #af272f;outline-offset:2px}
+/* Header navigation: split left/right around the centered logo */
+.fw-navlist{margin:0;padding:0;list-style:none;display:flex;align-items:center;gap:clamp(12px, 3.6vw - 16px, 36px)}
+.fw-navlist li{position:relative}.fw-dd li{position:static}
+.fw-navitem{display:inline-flex;align-items:center;height:44px;padding:0;border:0;background:none;cursor:pointer;font-family:Montserrat,Arial,Helvetica,sans-serif;font-size:10px;line-height:16px;font-weight:700;letter-spacing:clamp(0.6px, 0.21vw - 1.6px, 1.4px);text-transform:uppercase;white-space:nowrap;color:#ffffff !important;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:7px;text-decoration-thickness:1px;transition:text-decoration-color .2s}
+.fw-navitem:hover,.fw-navitem[aria-current="page"]{text-decoration-color:#ffffff}
+.fw-ddwrap{position:absolute;top:100%;left:-24px;min-width:240px}
+.fw-ddbg{position:absolute;inset:0;z-index:30;background:#202a44;mix-blend-mode:multiply;opacity:0.25;pointer-events:none}
+.fw-dd{position:relative;z-index:31;margin:0;padding:18px 24px 20px;list-style:none}
+.fw-dd li+li{margin-top:4px}
+.fw-dd a{display:block;padding:8px 0;font-size:10px;line-height:16px;white-space:nowrap;color:#d9d9d6 !important}
+.fw-dd a:hover,.fw-dd a[aria-current="page"]{color:#f1b434 !important}
+.fw-contact{display:inline-flex;align-items:center;height:44px;padding:0 clamp(12px, 1.5vw, 22px);border:1px solid #ffffff;font-size:10px;line-height:16px;font-weight:700;letter-spacing:0.14em;white-space:nowrap;color:#ffffff !important;transition:background .2s,color .2s,border-color .2s}
+.fw-contact:hover,.fw-contact[aria-current="page"]{background:#f1b434;border-color:#f1b434;color:#202a44 !important}
+/* Fading West gold rule: a Builder Gold bar set beneath the words it belongs to */
+.fw-rule::after{content:"";display:block;width:72px;height:4px;margin-top:18px;background:#f1b434}
+.fw-textlink{transition:color .2s}
+.fw-textlink:hover{color:#202a44 !important}
+/* Inquiry form */
+.fw-input{box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #9094a2;border-radius:0;background:#ffffff;font-family:Montserrat,Arial,Helvetica,sans-serif;font-size:16px;color:#202a44}
+textarea.fw-input{height:auto;min-height:120px;padding:14px 16px;line-height:1.6;resize:vertical}
+.fw-input:focus{outline:2px solid #202a44;outline-offset:0;border-color:#202a44}
+.fw-q{margin:0;padding:0;border:0;min-width:0}
+.fw-q legend{padding:0}
+.fw-opt{display:flex;align-items:center;gap:12px;min-height:44px;font-size:15px;line-height:1.4;color:#414140;cursor:pointer}
+.fw-opt input{flex-shrink:0;width:20px;height:20px;margin:0;accent-color:#202a44;cursor:pointer}
+.fw-submit{transition:background .2s,color .2s}
+.fw-submit:hover{background:#f1b434 !important;color:#202a44 !important}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="page">
+<div id="top" style="background: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; color: #414140">
+
+<section style="position: relative; min-height: clamp(420px, 34.72vw, 500px); display: flex; flex-direction: column; overflow: hidden; background: #161d30">
+<img src="assets/9fd40bdc3033ee68b618b4333b24f0d9.jpg" alt="A modern two-story Quartz home at Poncha Meadows with mixed white and gray siding and a second-floor balcony" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 50%; display: block">
+<div style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; background: {{heroScrim}}"></div>
+<header style="position: relative; height: 104px; box-sizing: border-box; padding: 0 clamp(20px, 3.9%, 56px); display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.2)">
+<div style="justify-self: start; display: flex; align-items: center">
+<nav aria-label="Primary"><ul class="fw-navlist">
+<li class="fw-has-dd" onMouseEnter="{{ ddAboutOpen }}" onMouseLeave="{{ ddClose }}"><button type="button" class="fw-navitem" aria-haspopup="true" aria-expanded="{{ ddAboutExpanded }}" onClick="{{ ddAboutToggle }}" style="font-size: 10px">About</button><sc-if value="{{ ddAboutShown }}" hint-placeholder-val="{{ false }}"><div class="fw-ddwrap"><div class="fw-ddbg" aria-hidden="true" style="background: #202a44; mix-blend-mode: multiply; opacity: 0.25"></div><ul class="fw-dd"><li><a href="our-story.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Our Story</a></li><li><a href="our-team.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Our Team</a></li><li><a href="faqs.html" style="font-size: 10px; line-height: 16px; font-weight: 700">FAQs</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Financing</a></li></ul></div></sc-if></li>
+<li class="fw-has-dd" onMouseEnter="{{ ddServeOpen }}" onMouseLeave="{{ ddClose }}"><button type="button" class="fw-navitem" aria-haspopup="true" aria-expanded="{{ ddServeExpanded }}" onClick="{{ ddServeToggle }}" style="font-size: 10px">Who We Serve</button><sc-if value="{{ ddServeShown }}" hint-placeholder-val="{{ false }}"><div class="fw-ddwrap"><div class="fw-ddbg" aria-hidden="true" style="background: #202a44; mix-blend-mode: multiply; opacity: 0.25"></div><ul class="fw-dd"><li><a href="municipalities-nonprofits.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Municipalities &amp; Nonprofits</a></li><li><a href="developers.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Developers</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Builders &amp; Dealers</a></li><li><a href="homeowners.html" style="font-size: 10px; line-height: 16px; font-weight: 700">Homeowners</a></li></ul></div></sc-if></li>
+<li class="fw-has-dd" onMouseEnter="{{ ddCollectionsOpen }}" onMouseLeave="{{ ddClose }}"><button type="button" class="fw-navitem" aria-haspopup="true" aria-expanded="{{ ddCollectionsExpanded }}" onClick="{{ ddCollectionsToggle }}" style="font-size: 10px">Home Collections</button><sc-if value="{{ ddCollectionsShown }}" hint-placeholder-val="{{ false }}"><div class="fw-ddwrap"><div class="fw-ddbg" aria-hidden="true" style="background: #202a44; mix-blend-mode: multiply; opacity: 0.25"></div><ul class="fw-dd"><li><a href="home-collections.html" style="font-size: 10px; line-height: 16px; font-weight: 700">The Cypress Collection</a></li><li><a href="home-collections.html" style="font-size: 10px; line-height: 16px; font-weight: 700">The Aspen Collection</a></li><li><a href="home-collections.html" style="font-size: 10px; line-height: 16px; font-weight: 700">The Redwood Collection</a></li></ul></div></sc-if></li>
+<li><a class="fw-navitem" href="portfolio.html" style="font-size: 10px">Portfolio</a></li>
+</ul></nav>
+</div>
+<a href="index.html" aria-label="Fading West home" onMouseLeave="{{ logoLeave }}" onFocus="{{ logoEnter }}" onBlur="{{ logoLeave }}" style="position: relative; display: block; line-height: 0"><svg viewBox="0 0 990.9 254.5" width="179" height="46" fill="#ffffff" aria-hidden="true" style="display: block; width: clamp(132px, 12.43vw, 179px); height: auto; aspect-ratio: 990.9 / 254.5; overflow: visible"><g style="opacity: {{ logoWordOpacity }}; transform: {{ logoWordTransform }}; transition: opacity 2.4s cubic-bezier(0.4, 0, 0.2, 1), transform 2.8s cubic-bezier(0.4, 0, 0.2, 1)"><path d="M506.93 213.07L484.92 142.68L456.52 142.68L433.42 212.450L411.42 142.68L379.57 142.68L415 251.94L448.09 251.94L469.94 185.45L490.85 251.94L523.94 251.94L559.37 142.68L529.87 142.68L506.93 213.07"></path><path d="M601.04 208.08L649.58 208.08L649.58 184.98L601.04 184.98L601.04 166.56L656.14 166.56L656.14 142.68L570.45 142.68L570.45 251.94L658.16 251.94L658.16 228.06L601.04 228.06L601.04 208.08"></path><path d="M743.51 191.53C738.05 189.490 731.15 187.6 722.83 185.82C715.44 184.26 710.08 182.76 706.75 181.3C703.43 179.84 701.76 177.66 701.76 174.750C701.76 171.84 703.17 169.46 705.970 167.65C708.79 165.830 713.26 164.92 719.4 164.92C729.18 164.92 739.27 167.72 749.68 173.34L759.2 150.4C753.89 147.28 747.75 144.91 740.78 143.3C733.81 141.690 726.73 140.87 719.56 140.87C709.05 140.87 700.17 142.44 692.94 145.56C685.71 148.68 680.27 152.93 676.63 158.27C672.99 163.63 671.17 169.65 671.17 176.31C671.17 183.9 673.15 189.94 677.1 194.41C681.05 198.88 685.79 202.13 691.3 204.16C696.82 206.2 703.69 208.09 711.9 209.87C719.4 211.53 724.83 213.12 728.22 214.62C731.6 216.13 733.29 218.45 733.29 221.57C733.29 227.5 727.36 230.47 715.5 230.47C709.26 230.47 702.91 229.48 696.45 227.5C690 225.53 684.33 222.92 679.45 219.7L669.3 242.48C674.5 246.13 681.26 249.04 689.59 251.22C697.91 253.41 706.49 254.5 715.34 254.5C725.74 254.5 734.59 252.91 741.87 249.74C749.16 246.56 754.62 242.33 758.26 237.02C761.9 231.71 763.73 225.78 763.73 219.23C763.73 211.63 761.72 205.63 757.71 201.2C753.7 196.78 748.97 193.56 743.51 191.53"></path><path d="M772 167.2L805.56 167.2L805.56 251.94L836.46 251.94L836.46 167.2L869.86 167.2L869.86 142.68L772 142.68L772 167.2"></path><path d="M410.48 73.98L458.7 73.98L458.7 50.11L410.48 50.11L410.48 26.06L465.26 26.06L465.26 2.19L379.58 2.19L379.58 111.44L410.48 111.44L410.48 73.98"></path><path d="M521.91 32.46L535.95 67.43L507.86 67.43L521.91 32.46M490.22 111.44L498.81 90.22L545 90.22L553.59 111.44L585.74 111.44L537.36 2.19L506.93 2.19L458.7 111.44L490.22 111.44"></path><path d="M626.63 86.77L626.63 26.85L646.14 26.85C655.51 26.85 663.02 29.51 668.7 34.81C674.36 40.11 677.2 47.45 677.2 56.81C677.2 66.17 674.36 73.52 668.7 78.82C663.02 84.13 655.51 86.77 646.14 86.77L626.63 86.77M679.23 104.73C688.49 100.25 695.67 93.91 700.77 85.68C705.87 77.47 708.42 67.85 708.42 56.81C708.42 45.79 705.87 36.16 700.77 27.940C695.67 19.73 688.49 13.37 679.23 8.9C669.97 4.43 659.36 2.19 647.39 2.19L595.73 2.19L595.73 111.44L647.39 111.44C659.36 111.44 669.97 109.21 679.23 104.73"></path><path d="M752.01 2.19L721.11 2.19L721.11 111.44L752.01 111.44L752.01 2.19"></path><path d="M840.3 60.41L792.08 2.19L766.64 2.19L766.64 111.44L796.92 111.44L796.92 53.23L845.14 111.44L870.58 111.44L870.58 2.19L840.3 2.19L840.3 60.41"></path><path d="M941.4 70.29L961.1 70.29L961.1 84.44C955.89 86.84 950.33 88.03 944.4 88.03C938.36 88.03 933.01 86.7 928.33 84.04C923.64 81.4 920 77.71 917.4 72.97C914.79 68.23 913.5 62.85 913.5 56.81C913.5 47.35 916.35 39.78 922.08 34.1C927.8 28.44 935.34 25.61 944.71 25.61C955.01 25.61 963.85 29.66 971.24 37.77L990.9 19.98C985.49 13.53 978.74 8.59 970.62 5.16C962.5 1.73 953.35 0 943.15 0C931.49 0 921.04 2.43 911.78 7.26C902.52 12.1 895.28 18.84 890.08 27.47C884.88 36.11 882.28 45.89 882.28 56.81C882.28 67.74 884.88 77.52 890.08 86.15C895.28 94.79 902.47 101.54 911.62 106.37C920.77 111.21 931.08 113.63 942.53 113.63C950.64 113.630 958.76 112.43 966.87 110.03C974.99 107.64 982.17 104.21 988.41 99.73L988.41 70.29L988.41 54.48L988.41 47.01L941.4 47.01L941.4 70.29"></path></g><g style="transform: {{ logoIconTransform }}; transition: transform 2.8s cubic-bezier(0.45, 0, 0.2, 1)"><path d="M142.03 199.47L89.17 252.33L240.11 252.33L187.25 199.47L142.03 199.47"></path><path d="M97.45 157.67L2.81 252.33L68.88 252.33L130.51 190.73L97.45 157.67"></path><path d="M213.73 107.49L341.08 234.85L341.08 2.06L0 2.06L0 234.83L97.46 137.37L140.64 180.56L213.73 107.49"></path><path d="M213.73 127.79L156.37 185.14L193.18 185.14L260.39 252.33L338.26 252.33L213.73 127.79"></path></g></svg><span aria-hidden="true" onMouseEnter="{{ logoEnter }}" style="position: absolute; left: {{ logoIconLeft }}; top: 0; width: 35%; height: 100%"></span></a>
+<div style="justify-self: end; display: flex; align-items: center; gap: clamp(12px, 3.6vw - 16px, 36px)">
+<nav aria-label="More"><ul class="fw-navlist">
+<li class="fw-has-dd" onMouseEnter="{{ ddNewsOpen }}" onMouseLeave="{{ ddClose }}"><button type="button" class="fw-navitem" aria-haspopup="true" aria-expanded="{{ ddNewsExpanded }}" onClick="{{ ddNewsToggle }}" style="font-size: 10px">In the News</button><sc-if value="{{ ddNewsShown }}" hint-placeholder-val="{{ false }}"><div class="fw-ddwrap"><div class="fw-ddbg" aria-hidden="true" style="background: #202a44; mix-blend-mode: multiply; opacity: 0.25"></div><ul class="fw-dd"><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Press</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Offsite Construction Summit</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">Precision Contractor Partnership</a></li><li><a href="#" style="font-size: 10px; line-height: 16px; font-weight: 700">DHHL Partnership</a></li></ul></div></sc-if></li>
+<li><a class="fw-navitem" href="#" style="font-size: 10px">For Sale</a></li>
+<li><a class="fw-navitem" href="careers.html" style="font-size: 10px">Careers</a></li>
+</ul></nav>
+<a class="fw-contact" href="contact.html" aria-current="page" style="font-size: 10px">CONTACT US</a>
+</div>
+</header>
+<div style="position: relative; flex-grow: 1; box-sizing: border-box; padding: clamp(56px, 5.56vw, 80px) clamp(24px, 8.333%, 120px); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 28px">
+<p style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 800; letter-spacing: 0.4em; color: #f1b434; text-transform: uppercase">Contact our sales team</p>
+<h1 style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 12px; font-family: Saira, Impact, &quot;Arial Narrow&quot;, sans-serif; color: #ffffff; text-transform: uppercase; width: min(1230px, calc(100vw - 48px)); font-weight: 800; letter-spacing: 0px; font-style: normal; font-size: 76px; line-height: 0.9"><span style="font-size: clamp(36px, 5.56vw, 80px); line-height: 0.88; font-weight: 400">Tell us about</span><span style="font-size: clamp(36px, 5.56vw, 80px); line-height: 0.88; font-weight: 800">your project</span></h1>
+</div>
+</section>
+
+<section id="inquiry" aria-labelledby="inquiry-h" style="background: #f4f4f3; padding: clamp(64px, 6.67vw, 96px) 0 clamp(72px, 7.78vw, 112px)">
+<div style="box-sizing: border-box; width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px clamp(40px, 4.44vw, 64px)">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div><a class="fw-textlink" href="contact.html" style="display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase"><svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 1L1 7l6 6"></path></svg>Back to contact</a></div>
+<h2 id="inquiry-h" style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(38px, 3.61vw, 52px); line-height: 1.1; color: #202a44; text-transform: uppercase"><span style="display: block; font-weight: 400">Connect with&nbsp;<span style="font-size: clamp(38px, 3.61vw, 52px)">our</span><span style="font-weight: 800; font-size: clamp(38px, 3.61vw, 52px)"> sales team</span></span></h2>
+<p style="margin: 4px 0 0; font-size: 18px; line-height: 1.7; color: #414140; text-align: justify; text-align-last: left; hyphens: none; text-wrap: pretty">Fill out the form to connect with our sales team and explore how we can bring your vision to life. Whether you’re looking for a quote or have questions about the next steps, we’re here&nbsp;to&nbsp;help.</p>
+<p style="margin: 0; padding-top: 20px; border-top: 1px solid #d9d9d6; font-size: 15px; line-height: 1.6; color: #414140">Prefer to talk? Call <a href="tel:7193168600" style="color: #202a44; font-weight: 700">719-316-8600</a>.</p>
+</div>
+<div style="flex: 2.4 1 600px; min-width: 0; box-sizing: border-box; padding: clamp(28px, 3.33vw, 48px); background: #ffffff">
+<sc-if value="{{ formOpen }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ submitForm }}" aria-labelledby="inquiry-h" style="display: flex; flex-direction: column; gap: 40px">
+<p style="margin: 0; font-size: 14px; line-height: 20px; color: #636a7c">Fields marked <span style="color: #af272f; font-weight: 700">*</span> are required.</p>
+
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: baseline; gap: 14px"><span style="font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f">01</span><h3 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 26px; line-height: 1.15; font-weight: 800; color: #202a44; text-transform: uppercase">About you</h3></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-first" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">First name <span aria-hidden="true" style="color: #af272f">*</span></label><input class="fw-input" id="f-first" name="firstName" type="text" required="{{ yes }}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-last" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Last name <span aria-hidden="true" style="color: #af272f">*</span></label><input class="fw-input" id="f-last" name="lastName" type="text" required="{{ yes }}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-email" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Email <span aria-hidden="true" style="color: #af272f">*</span></label><input class="fw-input" id="f-email" name="email" type="email" required="{{ yes }}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-phone" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Phone number <span aria-hidden="true" style="color: #af272f">*</span></label><input class="fw-input" id="f-phone" name="phone" type="tel" required="{{ yes }}"></div>
+</div>
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Preferred method of contact <span aria-hidden="true" style="color: #af272f">*</span></legend>
+<div style="display: flex; flex-wrap: wrap; gap: 0 32px">
+<label class="fw-opt"><input type="radio" name="contactMethod" value="Email" required="{{ yes }}">Email</label>
+<label class="fw-opt"><input type="radio" name="contactMethod" value="Phone" required="{{ yes }}">Phone</label>
+</div>
+</fieldset>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-company" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Company name <span aria-hidden="true" style="color: #af272f">*</span></label><input class="fw-input" id="f-company" name="company" type="text" required="{{ yes }}"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-website" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Company website (URL) <span aria-hidden="true" style="color: #af272f">*</span></label><input class="fw-input" id="f-website" name="website" type="text" required="{{ yes }}"></div>
+</div>
+</div>
+
+<div style="padding-top: 40px; border-top: 1px solid #d9d9d6; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: baseline; gap: 14px"><span style="font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f">02</span><h3 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 26px; line-height: 1.15; font-weight: 800; color: #202a44; text-transform: uppercase">Your project</h3></div>
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Project type <span aria-hidden="true" style="color: #af272f">*</span> <span style="font-weight: 400; color: #636a7c">(choose all that apply)</span></legend>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 0 24px">
+<label class="fw-opt"><input type="checkbox" name="projectType" value="Single Family (Including Single Family Homes and Multiplexes)">Single family (including single family homes and multiplexes)</label>
+<label class="fw-opt"><input type="checkbox" name="projectType" value="Multifamily (Apartments)">Multifamily (apartments)</label>
+<label class="fw-opt"><input type="checkbox" name="projectType" value="MicroHomes (ADUs)">MicroHomes (ADUs)</label>
+<label class="fw-opt"><input type="checkbox" name="projectType" value="Park Models">Park models</label>
+<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="checkbox" name="projectType" value="Other">Other</label><input class="fw-input" name="projectTypeOther" type="text" aria-label="Other project type" style="flex: 1 1 140px; width: auto; height: 44px"></div>
+</div>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-location" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Project location <span aria-hidden="true" style="color: #af272f">*</span></label><span id="f-location-hint" style="margin-top: -4px; font-size: 13px; line-height: 18px; color: #636a7c">Please include street address, city, state and zip code.</span><input class="fw-input" id="f-location" name="location" type="text" aria-describedby="f-location-hint" required="{{ yes }}"></div>
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">When would you request delivery of your homes? <span aria-hidden="true" style="color: #af272f">*</span></legend>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 0 24px">
+<label class="fw-opt"><input type="radio" name="delivery" value="As soon as possible - Project is shovel ready" required="{{ yes }}">As soon as possible: project is shovel ready</label>
+<label class="fw-opt"><input type="radio" name="delivery" value="Within the next 6 months" required="{{ yes }}">Within the next 6 months</label>
+<label class="fw-opt"><input type="radio" name="delivery" value="Within the next year" required="{{ yes }}">Within the next year</label>
+<label class="fw-opt"><input type="radio" name="delivery" value="Unknown at this time" required="{{ yes }}">Unknown at this time</label>
+</div>
+</fieldset>
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Is the land owned?</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 0 32px">
+<label class="fw-opt"><input type="radio" name="landOwned" value="Yes">Yes</label>
+<label class="fw-opt"><input type="radio" name="landOwned" value="No">No</label>
+<label class="fw-opt"><input type="radio" name="landOwned" value="The land is under contract.">The land is under contract</label>
+</div>
+</fieldset>
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">What kind of financing will be secured? <span aria-hidden="true" style="color: #af272f">*</span> <span style="font-weight: 400; color: #636a7c">(choose all that apply)</span></legend>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 0 24px">
+<label class="fw-opt"><input type="checkbox" name="financing" value="Cash">Cash</label>
+<label class="fw-opt"><input type="checkbox" name="financing" value="Grants">Grants</label>
+<label class="fw-opt"><input type="checkbox" name="financing" value="Loans">Loans</label>
+<label class="fw-opt"><input type="checkbox" name="financing" value="Unknown funding sources">Unknown funding sources</label>
+<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="checkbox" name="financing" value="Other">Other</label><input class="fw-input" name="financingOther" type="text" aria-label="Other financing" style="flex: 1 1 140px; width: auto; height: 44px"></div>
+</div>
+</fieldset>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 28px 24px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-homes" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">How many homes are you expecting to build? <span aria-hidden="true" style="color: #af272f">*</span></label><span id="f-homes-hint" style="margin-top: -4px; font-size: 13px; line-height: 18px; color: #636a7c">Please use a whole number.</span><input class="fw-input" id="f-homes" name="homeCount" type="number" min="1" step="1" aria-describedby="f-homes-hint" required="{{ yes }}"></div>
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Is the project for sale, for rent or home ownership? <span aria-hidden="true" style="color: #af272f">*</span></legend>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px">
+<label class="fw-opt"><input type="radio" name="tenure" value="For Sale" required="{{ yes }}">For sale</label>
+<label class="fw-opt"><input type="radio" name="tenure" value="For Rent" required="{{ yes }}">For rent</label>
+<label class="fw-opt"><input type="radio" name="tenure" value="Both" required="{{ yes }}">Both</label>
+<label class="fw-opt"><input type="radio" name="tenure" value="Home Ownership" required="{{ yes }}">Home ownership</label>
+</div>
+</fieldset>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-phases" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Does the project have multiple phases? <span aria-hidden="true" style="color: #af272f">*</span></label><span id="f-phases-hint" style="margin-top: -4px; font-size: 13px; line-height: 18px; color: #636a7c">If yes, please explain further.</span><textarea class="fw-input" id="f-phases" name="phases" rows="3" aria-describedby="f-phases-hint" required="{{ yes }}" style="min-height: 96px"></textarea></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 28px 24px">
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Have you worked on modular projects in the past? <span aria-hidden="true" style="color: #af272f">*</span></legend>
+<div style="display: flex; flex-wrap: wrap; gap: 0 32px">
+<label class="fw-opt"><input type="radio" name="modularBefore" value="Yes" required="{{ yes }}">Yes</label>
+<label class="fw-opt"><input type="radio" name="modularBefore" value="No" required="{{ yes }}">No</label>
+</div>
+</fieldset>
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Do you have a general contractor selected already? <span aria-hidden="true" style="color: #af272f">*</span></legend>
+<div style="display: flex; flex-wrap: wrap; gap: 0 32px">
+<label class="fw-opt"><input type="radio" name="contractor" value="Yes" required="{{ yes }}">Yes</label>
+<label class="fw-opt"><input type="radio" name="contractor" value="No" required="{{ yes }}">No</label>
+</div>
+</fieldset>
+</div>
+</div>
+
+<div style="padding-top: 40px; border-top: 1px solid #d9d9d6; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; align-items: baseline; gap: 14px"><span style="font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f">03</span><h3 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 26px; line-height: 1.15; font-weight: 800; color: #202a44; text-transform: uppercase">Last details</h3></div>
+<fieldset class="fw-q"><legend style="margin-bottom: 4px; font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">How did you hear about Fading West? <span aria-hidden="true" style="color: #af272f">*</span></legend>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 0 24px">
+<label class="fw-opt"><input type="radio" name="referral" value="Article/Trade Magazine" required="{{ yes }}">Article/trade magazine</label>
+<label class="fw-opt"><input type="radio" name="referral" value="Friend/Colleague" required="{{ yes }}">Friend/colleague</label>
+<label class="fw-opt"><input type="radio" name="referral" value="Internet Search Engine" required="{{ yes }}">Internet search engine</label>
+<label class="fw-opt"><input type="radio" name="referral" value="In-Person/Trade Conference" required="{{ yes }}">In-person/trade conference</label>
+<label class="fw-opt"><input type="radio" name="referral" value="Social Media" required="{{ yes }}">Social media</label>
+<label class="fw-opt"><input type="radio" name="referral" value="Worked with Fading West on Other Projects" required="{{ yes }}">Worked with Fading West on other projects</label>
+<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="radio" name="referral" value="Other" required="{{ yes }}">Other</label><input class="fw-input" name="referralOther" type="text" aria-label="Other way you heard about Fading West" style="flex: 1 1 140px; width: auto; height: 44px"></div>
+</div>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="f-about" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Tell us a little about your project <span aria-hidden="true" style="color: #af272f">*</span></label><textarea class="fw-input" id="f-about" name="about" rows="5" required="{{ yes }}" style="min-height: 140px"></textarea></div>
+</div>
+
+<div>
+<button class="fw-submit" type="submit" style="height: 56px; padding: 0 40px; display: inline-flex; align-items: center; gap: 14px; border: 0; border-radius: 0; background: #202a44; color: #ffffff; cursor: pointer; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase">Submit<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 1l6 6-6 6"></path></svg></button>
+</div>
+</form>
+</sc-if>
+<sc-if value="{{ formSent }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="padding: 24px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px">
+<h3 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(30px, 2.5vw, 36px); line-height: 1; color: #202a44; text-transform: uppercase"><span class="fw-rule" style="display: block; font-weight: 800">Thanks for reaching out</span></h3>
+<p style="margin: 0; max-width: 520px; font-size: 18px; line-height: 1.7; color: #414140">Our sales team will review your project and reach out to set up a call.</p>
+<a class="fw-textlink" href="contact.html" style="display: inline-flex; align-items: center; gap: 12px; min-height: 44px; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">Back to contact<svg width="8" height="14" viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 1l6 6-6 6"></path></svg></a>
+</div>
+</sc-if>
+</div>
+</div>
+</section>
+
+<footer style="background: #161d30; padding: clamp(64px, 6.11vw, 88px) 0 40px">
+<div style="box-sizing: border-box; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 8.333%, 120px); display: flex; flex-direction: column; gap: clamp(40px, 4.44vw, 64px)">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px clamp(40px, 4.44vw, 64px)">
+<div style="flex: 0 0 auto">
+<img src="assets/ec9ca1004370ee4f99967ed9f83e960c.svg" alt="Fading West" style="height: 56px; width: auto; display: block">
+<p style="margin: 24px 0 16px; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 1.23; font-weight: 700; color: #ffffff; text-transform: uppercase; letter-spacing: 2.6px; font-style: normal">We build community.</p>
+<address style="font-style: normal; font-size: 14px; line-height: 1.75; color: #d9d9d6">1950 McCormick Place<br>Buena Vista, CO 81211<br><a href="tel:7193168600" style="color: #ffffff">719-316-8600</a><br><a href="mailto:admin@fadingwest.com" style="color: #ffffff">admin@fadingwest.com</a></address>
+</div>
+<div style="flex: 1 1 760px; max-width: 920px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px 28px">
+<nav aria-label="About" style="flex: 0 1 auto">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">About</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li><a href="our-story.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Our Story</a></li>
+<li><a href="our-team.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Our Team</a></li>
+<li><a href="faqs.html" style="color: #ffffff; font-size: 14px; line-height: 20px">FAQs</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Financing</a></li>
+</ul>
+</nav>
+<nav aria-label="Who We Serve" style="flex: 0 1 auto">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Who We Serve</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li><a href="municipalities-nonprofits.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Municipalities &amp; Nonprofits</a></li>
+<li><a href="developers.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Developers</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Builders &amp; Dealers</a></li>
+<li><a href="homeowners.html" style="color: #ffffff; font-size: 14px; line-height: 20px">Homeowners</a></li>
+</ul>
+</nav>
+<nav aria-label="Home Collections" style="flex: 0 1 auto">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Home Collections</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li><a href="home-collections.html" style="color: #ffffff; font-size: 14px; line-height: 20px">The Cypress Collection</a></li>
+<li><a href="home-collections.html" style="color: #ffffff; font-size: 14px; line-height: 20px">The Aspen Collection</a></li>
+<li><a href="home-collections.html" style="color: #ffffff; font-size: 14px; line-height: 20px">The Redwood Collection</a></li>
+</ul>
+</nav>
+<nav aria-label="In the News" style="flex: 0 1 auto">
+<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">In the News</p>
+<ul style="margin: 18px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px">
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Press</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Offsite Construction Summit</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">Precision Contractor Partnership</a></li>
+<li><a href="#" style="color: #ffffff; font-size: 14px; line-height: 20px">DHHL Partnership</a></li>
+</ul>
+</nav>
+<nav aria-label="More" style="flex: 0 1 auto">
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 22px">
+<li><a href="portfolio.html" style="display: inline-block; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Portfolio</a></li>
+<li><a href="#" style="display: inline-block; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">For Sale</a></li>
+<li><a href="careers.html" style="display: inline-block; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #f1b434; text-transform: uppercase">Careers</a></li>
+</ul>
+</nav>
+</div>
+</div>
+<div style="padding-top: 24px; border-top: 1px solid #636a7c; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 28px">
+<p style="margin: 0; font-size: 13px; line-height: 1.55; color: #bcbfc7">© 2026 Fading West Development. All rights reserved.</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 28px">
+<li><a href="https://www.linkedin.com/company/fading-west/" style="display: inline-flex; align-items: center; height: 44px; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.2em">LINKEDIN</a></li>
+<li><a href="https://www.facebook.com/fadingwestdevelopment/" style="display: inline-flex; align-items: center; height: 44px; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.2em">FACEBOOK</a></li>
+<li><a href="https://www.instagram.com/fadingwestdevelopment/" style="display: inline-flex; align-items: center; height: 44px; color: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.2em">INSTAGRAM</a></li>
+</ul>
+</div>
+</div>
+</footer>
+
+</div>
+</template>
+<script src="js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  logoSet(p) { this.setState(p); }
+  ddSet(k) { this.setState({ dd: k }); }
+  renderVals() {
+    const o = this.props.heroOverlay ?? 0.55;
+    const bot = Math.min(0.95, o + 0.2).toFixed(2);
+    const dd = (this.state && this.state.dd) || '';
+    const ddAboutShown = dd === 'About';
+    const ddCollectionsShown = dd === 'Collections';
+    const ddServeShown = dd === 'Serve';
+    const ddNewsShown = dd === 'News';
+    const logoHidden = !!(this.state && this.state.logoTimerDone) && !(this.state && this.state.logoHover);
+    const sent = !!(this.state && this.state.sent);
+    return {
+      yes: true,
+      formOpen: !sent,
+      formSent: sent,
+      submitForm: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ sent: true }); },
+      logoWordOpacity: logoHidden ? '0' : '1',
+      logoWordTransform: logoHidden ? 'translateX(-180px)' : 'translateX(0px)',
+      logoIconTransform: logoHidden ? 'translateX(325px)' : 'translateX(0px)',
+      logoIconLeft: logoHidden ? '32.8%' : '0%',
+      logoEnter: () => { clearTimeout(this.logoLeaveTimer); this.logoSet({ logoHover: true }); },
+      logoLeave: () => { clearTimeout(this.logoLeaveTimer); this.logoLeaveTimer = setTimeout(() => this.logoSet({ logoHover: false }), 3000); },
+      ddAboutShown, ddAboutExpanded: ddAboutShown ? 'true' : 'false', ddAboutOpen: () => this.ddSet('About'), ddAboutToggle: () => this.ddSet(dd === 'About' ? '' : 'About'),
+      ddCollectionsShown, ddCollectionsExpanded: ddCollectionsShown ? 'true' : 'false', ddCollectionsOpen: () => this.ddSet('Collections'), ddCollectionsToggle: () => this.ddSet(dd === 'Collections' ? '' : 'Collections'),
+      ddServeShown, ddServeExpanded: ddServeShown ? 'true' : 'false', ddServeOpen: () => this.ddSet('Serve'), ddServeToggle: () => this.ddSet(dd === 'Serve' ? '' : 'Serve'),
+      ddNewsShown, ddNewsExpanded: ddNewsShown ? 'true' : 'false', ddNewsOpen: () => this.ddSet('News'), ddNewsToggle: () => this.ddSet(dd === 'News' ? '' : 'News'),
+      ddClose: () => this.ddSet(''),
+      heroScrim: 'linear-gradient(180deg, rgba(22, 29, 48, ' + o + ') 0%, rgba(22, 29, 48, ' + o + ') 55%, rgba(22, 29, 48, ' + bot + ') 100%)'
+    };
+  }
+  componentDidMount() {
+    this.logoTimer = setTimeout(() => this.setState({ logoTimerDone: true }), 7000);
+  }
+  componentWillUnmount() {
+    clearTimeout(this.logoTimer);
+    clearTimeout(this.logoLeaveTimer);
+  }
+}
+DCLite.mount(Component, document.getElementById('page'), document.getElementById('app'), {"heroOverlay": 0.55});
+</script>
+</body>
+</html>
