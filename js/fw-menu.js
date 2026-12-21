@@ -55,12 +55,13 @@
     var navs = document.querySelectorAll('#app footer nav');
     for (var i = 0; i < navs.length; i++) {
       var head = navs[i].querySelector('p');
-      var as = navs[i].querySelectorAll('a');
+      var headLink = head && head.querySelector('a');
+      var as = navs[i].querySelectorAll(head ? 'ul a' : 'a');
       if (head) {
         var g = document.createElement('div');
         g.className = 'fw-mnav-group';
         var h = document.createElement('p');
-        h.textContent = head.textContent.trim();
+        if (headLink) h.appendChild(link(headLink)); else h.textContent = head.textContent.trim();
         g.appendChild(h);
         var ul = document.createElement('ul');
         for (var j = 0; j < as.length; j++) { var li = document.createElement('li'); li.appendChild(link(as[j])); ul.appendChild(li); }
@@ -84,6 +85,10 @@
       if (c.childNodes.length) body.appendChild(c);
     }
     p.appendChild(body);
+    p.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a');
+      if (a && (a.getAttribute('href') || '').length > 1 && a.getAttribute('href').charAt(0) === '#') shut();
+    });
     p.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') { e.preventDefault(); shut(); return; }
       if (e.key !== 'Tab') return;

@@ -33,6 +33,7 @@ html.fw-mnav-lock{overflow:hidden}
 .fw-mnav-logo img{display:block;height:40px;width:auto}
 .fw-mnav-body{box-sizing:border-box;max-width:880px;margin:0 auto;padding:40px clamp(24px, 6.667vw, 56px) 64px;display:grid;grid-template-columns:repeat(auto-fit, minmax(min(240px, 100%), 1fr));gap:36px 48px}
 .fw-mnav-group p{margin:0 0 10px;font-size:13px;line-height:16px;font-weight:700;letter-spacing:0.2em;text-transform:uppercase;color:#f1b434}
+.fw-mnav-group p a{min-height:0;font-size:inherit;line-height:inherit;color:inherit;padding:14px 0;margin:-14px 0}
 .fw-mnav ul{margin:0;padding:0;list-style:none}
 .fw-mnav-group a{display:flex;align-items:center;min-height:44px;font-size:17px;line-height:1.3;color:#ffffff;text-decoration:none}
 .fw-mnav-more{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:4px 36px;padding-top:28px !important;border-top:1px solid #636a7c}
