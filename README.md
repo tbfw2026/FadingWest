@@ -29,6 +29,7 @@ Project pages, linked from `portfolio.html` and to each other with previous/next
 ## Folders
 
 - `js/dc-lite.js`: a small runtime that renders each page's template and runs its interactions (menus, dropdowns, galleries and lightboxes, carousels, FAQ accordions, the contact form steps). Each page's markup sits in `<template id="page">` and its own logic in a `<script>` at the bottom of that page. Each page's styles are in a `<style>` block in its `<head>`.
+- `css/fw-site.css` and `js/fw-menu.js`: shared phone and tablet rules for every page. Below 1024 px wide, the header links are replaced by a MENU button that opens a full-screen menu. The menu is built from the page footer's links, so it always matches the footer.
 - `assets/`: every photo, logo and video. Files are named by ID; the pages reference them directly. The three videos (Home hero, Our Story, Sawmill Meadow Village) are 14–18 MB each.
 
 ## Run it locally
@@ -51,10 +52,4 @@ Then visit http://localhost:8000.
 
 - **Contact forms.** The forms walk through their steps and show a thank-you, but they don't send anything yet. Connect a form service (Formspree, Basin or similar) in each page's form handler.
 - **Links with no page yet.** These menu and footer links still point to `#`: Financing, Builders & Dealers, Press, Offsite Construction Summit, Precision Contractor Partnership, DHHL Partnership, For Sale, the LinkedIn / Facebook / Instagram icons, and on the Warranty page "File a claim" and "Read the full terms".
-- **Phone layout.** Four pages are wider than a phone screen at 390 px and scroll sideways:
-  - `index.html`: the Home page is set to a fixed 1440 px width.
-  - `our-team.html`: one intro paragraph has a fixed 948 px width.
-  - `warranty.html`: one large heading doesn't wrap.
-  - `contact-sales.html`: the form fields are a few pixels too wide.
-  The other pages fit a phone screen.
 - **Fonts.** Saira and Montserrat load from Google Fonts.

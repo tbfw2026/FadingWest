@@ -35,6 +35,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #af27
 .fw-gold-btn{transition:background .2s,color .2s}
 .fw-gold-btn:hover{background:#ffffff !important;color:#202a44 !important}
 </style>
+<link rel="stylesheet" href="css/fw-site.css">
 </head>
 <body>
 <div id="app"></div>
@@ -74,7 +75,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #af27
 <h2 style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">FIVE DIVISIONS OF FADING WEST</h2>
 <div style="width: fit-content; max-width: 100%; display: flex; flex-direction: column; align-items: center; gap: 20px">
 <p style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(36px, 3.9vw, 56px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase; text-wrap: balance">FROM RAW LAND TO <span class="fw-rule fw-rule--fit">KEYS IN HAND</span></p>
-<p style="margin: 0; max-width: 760px; font-size: 18px; line-height: 1.7; color: #414140; text-wrap: pretty; width: 948px">Fading West is comprised of five divisions: <b style="color: #202a44">Development</b>, <b style="color: #202a44">Capital Partners</b>, <b style="color: #202a44">Building Systems</b>, <b style="color: #202a44">Construction</b>, and <b style="color: #202a44">Properties</b>. Collectively these divisions span the entire housing value stream from raw land to keys in&nbsp;hand.</p>
+<p style="margin: 0; max-width: min(760px, calc(100vw - 48px)); font-size: 18px; line-height: 1.7; color: #414140; text-wrap: pretty; width: 948px">Fading West is comprised of five divisions: <b style="color: #202a44">Development</b>, <b style="color: #202a44">Capital Partners</b>, <b style="color: #202a44">Building Systems</b>, <b style="color: #202a44">Construction</b>, and <b style="color: #202a44">Properties</b>. Collectively these divisions span the entire housing value stream from raw land to keys in&nbsp;hand.</p>
 </div>
 <ol aria-label="Fading West divisions" style="margin: clamp(24px, 2.78vw, 40px) 0 0; padding: 0; width: 100%; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: clamp(12px, 1.11vw, 16px)">
 <li style="box-sizing: border-box; padding: 28px 16px; background: #f4f4f3; display: flex; flex-direction: column; align-items: center; gap: 10px"><span aria-hidden="true" style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 18px; line-height: 1.2; color: #af272f">I</span><span style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: 20px; line-height: 1.15; font-weight: 800; color: #202a44; text-transform: uppercase">Development</span></li>
@@ -291,5 +292,6 @@ class Component extends DCLogic {
 }
 DCLite.mount(Component, document.getElementById('page'), document.getElementById('app'), {"heroOverlay": 0.6});
 </script>
+<script src="js/fw-menu.js"></script>
 </body>
 </html>

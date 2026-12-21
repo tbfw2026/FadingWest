@@ -39,6 +39,7 @@ textarea.fw-input{height:auto;min-height:120px;padding:14px 16px;line-height:1.6
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="css/fw-site.css">
 </head>
 <body>
 <div id="app"></div>
@@ -114,7 +115,7 @@ html{scroll-behavior:smooth}
 <label class="fw-opt"><input type="checkbox" name="projectType" value="Multifamily (Apartments)">Multifamily (apartments)</label>
 <label class="fw-opt"><input type="checkbox" name="projectType" value="MicroHomes (ADUs)">MicroHomes (ADUs)</label>
 <label class="fw-opt"><input type="checkbox" name="projectType" value="Park Models">Park models</label>
-<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="checkbox" name="projectType" value="Other">Other</label><input class="fw-input" name="projectTypeOther" type="text" aria-label="Other project type" style="flex: 1 1 140px; width: auto; height: 44px"></div>
+<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="checkbox" name="projectType" value="Other">Other</label><input class="fw-input" name="projectTypeOther" type="text" aria-label="Other project type" style="flex: 1 1 120px; width: auto; min-width: 0; height: 44px"></div>
 </div>
 </fieldset>
 <div style="display: flex; flex-direction: column; gap: 8px"><label for="f-location" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Project location <span aria-hidden="true" style="color: #af272f">*</span></label><span id="f-location-hint" style="margin-top: -4px; font-size: 13px; line-height: 18px; color: #636a7c">Please include street address, city, state and zip code.</span><input class="fw-input" id="f-location" name="location" type="text" aria-describedby="f-location-hint" required="{{ yes }}"></div>
@@ -139,7 +140,7 @@ html{scroll-behavior:smooth}
 <label class="fw-opt"><input type="checkbox" name="financing" value="Grants">Grants</label>
 <label class="fw-opt"><input type="checkbox" name="financing" value="Loans">Loans</label>
 <label class="fw-opt"><input type="checkbox" name="financing" value="Unknown funding sources">Unknown funding sources</label>
-<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="checkbox" name="financing" value="Other">Other</label><input class="fw-input" name="financingOther" type="text" aria-label="Other financing" style="flex: 1 1 140px; width: auto; height: 44px"></div>
+<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="checkbox" name="financing" value="Other">Other</label><input class="fw-input" name="financingOther" type="text" aria-label="Other financing" style="flex: 1 1 120px; width: auto; min-width: 0; height: 44px"></div>
 </div>
 </fieldset>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 28px 24px; align-items: start">
@@ -180,7 +181,7 @@ html{scroll-behavior:smooth}
 <label class="fw-opt"><input type="radio" name="referral" value="In-Person/Trade Conference" required="{{ yes }}">In-person/trade conference</label>
 <label class="fw-opt"><input type="radio" name="referral" value="Social Media" required="{{ yes }}">Social media</label>
 <label class="fw-opt"><input type="radio" name="referral" value="Worked with Fading West on Other Projects" required="{{ yes }}">Worked with Fading West on other projects</label>
-<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="radio" name="referral" value="Other" required="{{ yes }}">Other</label><input class="fw-input" name="referralOther" type="text" aria-label="Other way you heard about Fading West" style="flex: 1 1 140px; width: auto; height: 44px"></div>
+<div style="display: flex; align-items: center; gap: 12px"><label class="fw-opt"><input type="radio" name="referral" value="Other" required="{{ yes }}">Other</label><input class="fw-input" name="referralOther" type="text" aria-label="Other way you heard about Fading West" style="flex: 1 1 120px; width: auto; min-width: 0; height: 44px"></div>
 </div>
 </fieldset>
 <div style="display: flex; flex-direction: column; gap: 8px"><label for="f-about" style="font-size: 14px; line-height: 20px; font-weight: 700; color: #202a44">Tell us a little about your project <span aria-hidden="true" style="color: #af272f">*</span></label><textarea class="fw-input" id="f-about" name="about" rows="5" required="{{ yes }}" style="min-height: 140px"></textarea></div>
@@ -312,5 +313,6 @@ class Component extends DCLogic {
 }
 DCLite.mount(Component, document.getElementById('page'), document.getElementById('app'), {"heroOverlay": 0.55});
 </script>
+<script src="js/fw-menu.js"></script>
 </body>
 </html>

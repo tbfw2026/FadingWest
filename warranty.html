@@ -29,6 +29,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #af27
 .fw-contact{display:inline-flex;align-items:center;height:44px;padding:0 clamp(12px, 1.5vw, 22px);border:1px solid #ffffff;font-size:10px;line-height:16px;font-weight:700;letter-spacing:0.14em;white-space:nowrap;color:#ffffff !important;transition:background .2s,color .2s,border-color .2s}
 .fw-contact:hover{background:#f1b434;border-color:#f1b434;color:#202a44 !important}
 </style>
+<link rel="stylesheet" href="css/fw-site.css">
 </head>
 <body>
 <div id="app"></div>
@@ -74,7 +75,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #af27
 <div style="box-sizing: border-box; width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 clamp(24px, 8.333%, 120px); display: flex; flex-direction: column; align-items: center; gap: clamp(48px, 6.11vw, 88px)">
 <div style="width: fit-content; max-width: min(1040px, 100%); display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
 <p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">FADING WEST + HomeCarePlus<sup style="position: relative; top: -0.7em; font-size: 0.55em; line-height: 0; vertical-align: baseline; letter-spacing: 0px">®</sup> Warranty Program</p>
-<h2 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(40px, 5vw, 72px); line-height: 0.95; font-weight: 800; color: #202a44; text-transform: uppercase; width: 1085px">A BETTER WARRANTY BUILT IN.</h2>
+<h2 style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(40px, 5vw, 72px); line-height: 0.95; font-weight: 800; color: #202a44; text-transform: uppercase; width: 1085px; max-width: calc(100vw - 48px)">A BETTER WARRANTY BUILT IN.</h2>
 <p style="margin: 0; width: 0; min-width: 100%; font-size: 20px; line-height: 1.6; color: #414140; text-wrap: pretty">Fading West Homes has partnered with HomeCarePlus<sup style="position: relative; top: -0.7em; font-size: 0.55em; line-height: 0; vertical-align: baseline; letter-spacing: 0px">®</sup> to back every qualifying home with a<br><b>7-year systems warranty and a 10-year structural warranty.</b></p>
 </div>
 </div>
@@ -425,5 +426,6 @@ class Component extends DCLogic {
 }
 DCLite.mount(Component, document.getElementById('page'), document.getElementById('app'), {"heroOverlay": 0.72});
 </script>
+<script src="js/fw-menu.js"></script>
 </body>
 </html>
