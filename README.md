@@ -55,7 +55,7 @@ Then visit http://localhost:8000.
 ## Before launch
 
 - **Contact forms.** The forms walk through their steps and show a thank-you, but they don't send anything yet. Connect a form service (Formspree, Basin or similar) in each page's form handler.
-- **Links with no page yet.** These menu and footer links still point to `#`: Financing, Builders & Dealers, Press, Offsite Construction Summit, Precision Contractor Partnership, DHHL Partnership, For Sale, the LinkedIn / Facebook / Instagram icons, and on the Warranty page "File a claim" and "Read the full terms".
+- **Links with no page yet.** These menu and footer links still point to `#`: Financing, Builders & Dealers, Press, Offsite Construction Summit, Precision Contractor Partnership, DHHL Partnership, For Sale, and on the Warranty page "File a claim" and "Read the full terms".
 - **Blog photos.** The O‘ahu photos and the Sawtooth ribbon-cutting photo are screen-size copies (1,211 px wide). Replace them with the originals.
 - **O‘ahu gallery.** The post shows 4 of 47 photos; "View all 47 photos" opens the post on the current fadingwest.com. Add the full gallery here before the domain moves to this site.
 - **Fonts.** Saira and Montserrat load from Google Fonts.
