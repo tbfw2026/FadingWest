@@ -1,6 +1,6 @@
 # Fading West website
 
-Static site for Fading West (fadingwest.com): Home, About, Who We Serve, Home Collections, Portfolio with 18 project pages, Careers, Warranty, Contact, Press and the Blog with three posts.
+Static site for Fading West (fadingwest.com): Home, About, Who We Serve, Home Collections, Portfolio with 18 project pages, Careers, Warranty, Financing, Contact, Press and the Blog with three posts.
 
 Exported from the Fading West design canvases. Plain HTML, CSS and JavaScript, with no build step and nothing to install.
 
@@ -12,6 +12,7 @@ Exported from the Fading West design canvases. Plain HTML, CSS and JavaScript, w
 | `our-story.html` | Our Story |
 | `our-team.html` | Our Team |
 | `faqs.html` | FAQs |
+| `financing.html` | Financing: six lending partners |
 | `municipalities-nonprofits.html` | Municipalities & Nonprofits |
 | `developers.html` | Developers |
 | `builders-dealers.html` | Builders & Dealers |
@@ -59,8 +60,10 @@ Then visit http://localhost:8000.
 ## Before launch
 
 - **Contact forms.** The forms walk through their steps and show a thank-you, but they don't send anything yet. Connect a form service (Formspree, Basin or similar) in each page's form handler.
-- **Links with no page yet.** These menu and footer links still point to `#`: Financing, For Sale, and on the Warranty page "File a claim" and "Read the full terms".
+- **Links with no page yet.** These menu and footer links still point to `#`: For Sale, and on the Warranty page "File a claim" and "Read the full terms".
 - **To confirm: Builders & Dealers.** Confirm that the "You, on the site" list applies to every builder in the network (flagged 2026-12-21).
+- **To confirm: Financing.** Lender names, numbers, links and claims come from the current fadingwest.com, read 2026-12-21, with light copy edits. Ask each lender to approve its entry.
+- **Lender logos.** The Financing logos are screen-size PNGs. Replace them with vector files from each lender.
 - **Summit presentation.** The Offsite Construction Summit page downloads the PDF from the current fadingwest.com. Copy it here before the domain moves to this site.
 - **Blog photos.** The O‘ahu photos and the Sawtooth ribbon-cutting photo are screen-size copies (1,211 px wide). Replace them with the originals.
 - **O‘ahu gallery.** The post shows 4 of 47 photos; "View all 47 photos" opens the post on the current fadingwest.com. Add the full gallery here before the domain moves to this site.
