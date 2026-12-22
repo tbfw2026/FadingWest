@@ -194,7 +194,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #af272f;outline-offset:2p
 <tr><th scope="row">Bedrooms</th><td>{{ m.beds }}</td></tr>
 <tr><th scope="row">Bathrooms</th><td>{{ m.baths }}</td></tr>
 <tr><th scope="row">Stories</th><td>{{ m.stories }}</td></tr>
-<tr><th scope="row">Module width</th><td style="color: {{ m.widthsColor }}">{{ m.widths }}</td></tr>
+<tr style="display: {{ m.widthsRow }}"><th scope="row">Module width</th><td>{{ m.widths }}</td></tr>
 <tr><th scope="row">Named for</th><td>{{ m.peak }}</td></tr>
 </tbody>
 </table>
@@ -387,7 +387,7 @@ class Component extends DCLogic {
     // side: true puts two drawings next to each other instead of one above the other.
     // pdf: add a link to show "Download floor plan (PDF)"; empty shows "Request this floor plan".
     return [
-      { name: 'Crestone Ranch', stories: '1', beds: '2', baths: '2', sqft: '1,150', price: '$264,500 – $460,000', widths: '14′ or 16′', confirmWidths: true, peak: 'Crestone Peak, 14,294 ft',
+      { name: 'Crestone Ranch', stories: '1', beds: '2', baths: '2', sqft: '1,150', price: '$264,500 – $460,000', widths: '', peak: 'Crestone Peak, 14,294 ft',
         desc: 'A streamlined, easily livable design that balances comfort, space and efficient delivery. The Crestone Ranch is well suited to buyers who want a practical home that still feels elevated and refined.',
         note: 'The kitchen and living area share one side of the home, with both bedrooms on the other. Gold marks the factory-built deck.',
         thumb: 'assets/59abc48b38497985b9e77834038a38f4.jpg', pdf: '',
@@ -464,8 +464,8 @@ class Component extends DCLogic {
       caption: shot.cap || '', hasCaption: !!shot.cap,
       hasShots: n > 1, shotLabel: (si + 1) + ' / ' + n,
       roofs: x.roofs || [], hasRoofs: !!x.roofs,
-      // confirmWidths marks a width still to be confirmed. See README, Before launch.
-      widthsColor: '#202a44',
+      // Leave widths empty to hide the Module width row until it is confirmed.
+      widthsRow: x.widths ? 'table-row' : 'none',
       hasPdf: !!x.pdf, noPdf: !x.pdf, pdfAria: 'Download the ' + x.name + ' floor plan (PDF)',
       dir: side ? 'row' : 'column', rowAlign: side ? 'flex-start' : 'center',
       rowMax: Math.round(topW * scale) + 'px',

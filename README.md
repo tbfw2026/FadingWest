@@ -67,7 +67,7 @@ Then visit http://localhost:8000.
 - **Links with no page yet.** These menu and footer links still point to `#`: on the Warranty page, "File a claim" and "Read the full terms".
 - **To confirm: Builders & Dealers.** Confirm that the "You, on the site" list applies to every builder in the network (flagged 2026-12-21).
 - **To confirm: Financing.** Lender names, numbers, links and claims come from the current fadingwest.com, read 2026-12-21, with light copy edits. Ask each lender to approve its entry.
-- **To confirm: collection specs.** Crestone Ranch module width (`confirmWidths` in `redwood-collection.html`); Torreys, Maui and Harvard specs; Democrat and Cloud Ranch prices; Ellingwood, Redcloud, Shasta Ranch and Wilson Ranch bed and bath counts; Aspen prices and the 2-car garage. Specs sit in `models()` at the bottom of each page.
+- **To confirm: collection specs.** Crestone Ranch module width (left off the page: `widths` is empty in `redwood-collection.html`); Maui and Harvard specs; Democrat and Cloud Ranch prices; Ellingwood, Redcloud, Shasta Ranch and Wilson Ranch bed and bath counts; Aspen prices and the 2-car garage. Specs sit in `models()` at the bottom of each page.
 - **Collection PDFs.** The Cypress floor plan PDFs, finishes guide and catalog download still open on the current fadingwest.com. Copy them here before the domain moves to this site.
 - **For Sale listings.** Homes, bed and bath counts, copy and links come from the current fadingwest.com, read 2026-12-21. Confirm each home is still available and check its bed and bath count against its listing.
 - **For Sale photos.** The listing photos are screen-size copies (about 1,200 px wide). Replace them with the originals.
