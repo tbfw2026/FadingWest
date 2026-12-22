@@ -23,6 +23,8 @@ Exported from the Fading West design canvases. Plain HTML, CSS and JavaScript, w
 | `contact.html` | Contact Us |
 | `contact-sales.html` | Contact our sales team (inquiry form) |
 | `press.html` | Press: featured stories, coverage cards and news releases |
+| `offsite-construction-summit.html` | Offsite Construction Summit, Los Angeles, June 23, 2026 |
+| `precision-contractors-partnership.html` | Precision Contractors partnership announcement, June 2026 |
 | `blog.html` | Blog: all posts |
 | `blog-western-colorado-university.html` | Post: Western Colorado University (December 16, 2026) |
 | `blog-five-years.html` | Post: Five years (November 1, 2026) |
@@ -57,8 +59,9 @@ Then visit http://localhost:8000.
 ## Before launch
 
 - **Contact forms.** The forms walk through their steps and show a thank-you, but they don't send anything yet. Connect a form service (Formspree, Basin or similar) in each page's form handler.
-- **Links with no page yet.** These menu and footer links still point to `#`: Financing, Offsite Construction Summit, Precision Contractor Partnership, DHHL Partnership, For Sale, and on the Warranty page "File a claim" and "Read the full terms".
+- **Links with no page yet.** These menu and footer links still point to `#`: Financing, For Sale, and on the Warranty page "File a claim" and "Read the full terms".
 - **To confirm: Builders & Dealers.** Confirm that the "You, on the site" list applies to every builder in the network (flagged 2026-12-21).
+- **Summit presentation.** The Offsite Construction Summit page downloads the PDF from the current fadingwest.com. Copy it here before the domain moves to this site.
 - **Blog photos.** The O‘ahu photos and the Sawtooth ribbon-cutting photo are screen-size copies (1,211 px wide). Replace them with the originals.
 - **O‘ahu gallery.** The post shows 4 of 47 photos; "View all 47 photos" opens the post on the current fadingwest.com. Add the full gallery here before the domain moves to this site.
 - **Fonts.** Saira and Montserrat load from Google Fonts.
