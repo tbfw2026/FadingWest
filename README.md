@@ -1,6 +1,6 @@
 # Fading West website
 
-Static site for Fading West (fadingwest.com): Home, About, Who We Serve, Home Collections, Portfolio with 18 project pages, Careers, Warranty, Financing, For Sale, Contact, Press and the Blog with three posts.
+Static site for Fading West (fadingwest.com): Home, About, Who We Serve, Home Collections with a page for each collection, Portfolio with 18 project pages, Careers, Warranty, Financing, For Sale, Contact, Press and the Blog with three posts.
 
 Exported from the Fading West design canvases. Plain HTML, CSS and JavaScript, with no build step and nothing to install.
 
@@ -19,6 +19,9 @@ Exported from the Fading West design canvases. Plain HTML, CSS and JavaScript, w
 | `builders-dealers.html` | Builders & Dealers |
 | `homeowners.html` | Homeowners |
 | `home-collections.html` | Home Collections (Cypress, Aspen, Redwood) |
+| `cypress-collection.html` | The Cypress Collection: 12 models with a model picker, specs and floor plans |
+| `aspen-collection.html` | The Aspen Collection: 4 models |
+| `redwood-collection.html` | The Redwood Collection: 5 models |
 | `portfolio.html` | Portfolio: all projects |
 | `careers.html` | Careers |
 | `warranty.html` | Warranty |
@@ -64,6 +67,8 @@ Then visit http://localhost:8000.
 - **Links with no page yet.** These menu and footer links still point to `#`: on the Warranty page, "File a claim" and "Read the full terms".
 - **To confirm: Builders & Dealers.** Confirm that the "You, on the site" list applies to every builder in the network (flagged 2026-12-21).
 - **To confirm: Financing.** Lender names, numbers, links and claims come from the current fadingwest.com, read 2026-12-21, with light copy edits. Ask each lender to approve its entry.
+- **To confirm: collection specs.** Crestone Ranch module width (shown as 14′ or 16′ for now); Maui and Harvard specs; Democrat and Cloud Ranch prices; Ellingwood, Redcloud, Shasta Ranch and Wilson Ranch bed and bath counts; Aspen prices and the 2-car garage. Specs sit in `models()` at the bottom of each page.
+- **Collection PDFs.** The Cypress floor plan PDFs, finishes guide and catalog download still open on the current fadingwest.com. Copy them here before the domain moves to this site.
 - **For Sale listings.** Homes, bed and bath counts, copy and links come from the current fadingwest.com, read 2026-12-21. Confirm each home is still available and check its bed and bath count against its listing.
 - **For Sale photos.** The listing photos are screen-size copies (about 1,200 px wide). Replace them with the originals.
 - **Lender logos.** The Financing logos are screen-size PNGs. Replace them with vector files from each lender.
