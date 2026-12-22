@@ -86,15 +86,17 @@
       return {
         get nodes() { var out = [start]; items.forEach(function (it) { out.push.apply(out, it.nodes); }); return out; },
         update: function (s) {
-          items.forEach(function (it) { it.nodes.forEach(function (n) { if (n.parentNode) n.parentNode.removeChild(n); }); });
-          items = [];
           var list = evaluate(listExpr, s) || [], ref = start;
+          while (items.length > list.length) items.pop().nodes.forEach(function (n) { if (n.parentNode) n.parentNode.removeChild(n); });
           Array.prototype.forEach.call(list, function (item, i) {
-            var scope = Object.create(s); scope[asName] = item; scope.index = i;
-            var inst = compileChildren(tpl);
-            inst.nodes.forEach(function (n) { ref.parentNode.insertBefore(n, ref.nextSibling); ref = n; });
+            var scope = Object.create(s); scope[asName] = item; scope.index = scope.$index = i;
+            var inst = items[i];
+            if (!inst) {
+              inst = compileChildren(tpl); items.push(inst);
+              inst.nodes.forEach(function (n) { ref.parentNode.insertBefore(n, ref.nextSibling); ref = n; });
+            }
             inst.update(scope);
-            items.push(inst);
+            var ns = inst.nodes; if (ns.length) ref = ns[ns.length - 1];
           });
         }
       };
